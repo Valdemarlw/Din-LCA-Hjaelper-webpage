@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import { SectionWrapper } from "../ui/SectionWrapper";
 import { Sheet } from "../ui/Sheet";
 import { Button } from "../ui/Button";
@@ -55,6 +56,15 @@ export function Pricing() {
           <p className="mt-6 max-w-md text-[15px] leading-relaxed text-muted">
             Rækkehuse og projekter med flere boliger starter ved 8.000 kr og prissættes manuelt.
             Du får altid et fast tilbud, når vi har set projektmaterialet.
+          </p>
+          <p className="mt-4 max-w-md text-[15px] leading-relaxed text-muted">
+            Se priserne pr. bygningstype i{" "}
+            <Link
+              to="/blog/lca-beregning-pris"
+              className="font-medium text-green underline decoration-spark decoration-2 underline-offset-4"
+            >
+              Hvad koster en LCA-beregning?
+            </Link>
           </p>
         </div>
 
