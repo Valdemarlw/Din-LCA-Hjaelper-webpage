@@ -15,6 +15,13 @@ const textLink =
   "shrink-0 text-sm font-semibold text-green underline decoration-spark/70 underline-offset-4 transition-colors hover:decoration-spark";
 const readMore =
   "mt-6 text-sm font-semibold text-green underline decoration-spark/70 underline-offset-4 group-hover:decoration-spark";
+// Google viser /viden for krav- og sommerhussøgningerne; svarartiklerne skal kunne nås herfra,
+// også når de ikke er blandt de tre nyeste.
+const answerLinks = [
+  { slug: "klimakrav-2025", label: "LCA-krav 2025 i BR18" },
+  { slug: "graensevaerdier-co2", label: "Grænseværdier for CO₂ i byggeri" },
+  { slug: "lca-sommerhuse", label: "LCA-beregning for sommerhus" },
+];
 const linkSheet =
   "group flex h-full flex-col rounded-sheet bg-white p-6 ring-1 ring-line transition-[box-shadow] duration-150 hover:ring-green/40";
 
@@ -123,6 +130,15 @@ export function VidenPage() {
             </div>
           ))}
         </div>
+        <ul className="mt-6 flex flex-col gap-3 md:flex-row md:flex-wrap md:gap-x-8 md:px-4">
+          {answerLinks.map((link) => (
+            <li key={link.slug}>
+              <Link to={`/blog/${link.slug}`} className={textLink}>
+                {link.label}
+              </Link>
+            </li>
+          ))}
+        </ul>
       </Band>
 
       {/* LCA-ordbog */}
