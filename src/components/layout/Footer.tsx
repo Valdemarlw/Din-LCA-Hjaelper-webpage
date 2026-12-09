@@ -5,6 +5,7 @@ import { Logo } from "../ui/Logo";
 const videnLinks = [
   { to: "/blog", label: "Artikler" },
   { to: "/lca-beregning", label: "LCA-beregning" },
+  { to: "/blog/lca-beregning-pris", label: "Pris på LCA-beregning" },
   { to: "/referenceprojekter", label: "Referenceprojekter" },
   { to: "/ordbog", label: "LCA-ordbog" },
   { to: "/sammenligninger/din-lca-hjaelper-vs-lcabyg", label: "vs. LCAbyg" },
