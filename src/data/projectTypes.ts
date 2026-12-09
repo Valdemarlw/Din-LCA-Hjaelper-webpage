@@ -110,7 +110,7 @@ export const projectTypes: ProjectType[] = [
     slug: "sommerhus",
     title: "LCA-beregning for sommerhuse",
     description:
-      "LCA-beregning for sommerhuse, campinghytter og ferieboliger. Grænseværdi 4,0 (under 150 m²) eller 6,7 (over 150 m²). En komplet beregning koster typisk 5.000-7.000 kr ekskl. moms.",
+      "LCA-beregning for sommerhuse, campinghytter og ferieboliger. Grænseværdi 4,0 (under 150 m²) eller 6,7 (fra 150 m²). En komplet beregning koster typisk 5.000-7.000 kr ekskl. moms.",
     grensevaerdi: "4,0 / 6,7",
     a4a5Grense: "1,5",
     content: [
