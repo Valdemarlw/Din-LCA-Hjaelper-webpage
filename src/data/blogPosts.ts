@@ -479,7 +479,8 @@ export const blogPosts: BlogPost[] = [
     description:
       "En LCA-beregning opgør et byggeris CO₂-udledning over en 50-årig betragtningsperiode. Læs om hvad LCA er, hvornår det er lovpligtigt, og hvordan processen foregår.",
     date: "2026-04-02",
-    readingTime: "6 min",
+    updated: "2026-12-14",
+    readingTime: "7 min",
     content: [
       {
         type: "paragraph",
@@ -561,15 +562,27 @@ export const blogPosts: BlogPost[] = [
       },
       {
         type: "heading2",
+        text: "LCA-beregning med præfabrikerede badeværelser og moduler",
+      },
+      {
+        type: "paragraph",
+        text: "Et præfabrikeret badeværelse indgår i LCA-beregningen efter de samme regler som resten af bygningen. Det er de bygningsdele, BR18 § 297, stk. 6 og Bilag 2, tabel 6 omfatter, der skal med, uanset om de er bygget på pladsen eller leveret som færdigt modul.",
+      },
+      {
+        type: "paragraph",
+        text: "Forskellen ligger i mængdeopgørelsen. Tegninger og BIM-model viser sjældent et badeværelsesmodul lag for lag, så SBi-anvisning 283 anbefaler at supplere med leverandørens data, hvor modellen ikke er retvisende. Det gælder også andre sammensatte elementer som skeletvægge, trapper og altaner. Det er den indbyggede mængde, der tæller, så leverede mængder kan bruges fratrukket affald og overskud.",
+      },
+      {
+        type: "paragraph",
+        text: "Har leverandøren en [EPD](/ordbog/epd) for modulet eller dets materialer, kan den bruges i stedet for de [generiske data](/ordbog/generiske-data), når den er relevant, gyldig og udført efter DS/EN 15804 (BR18 § 297, stk. 8). Uden EPD regnes med de generiske data.",
+      },
+      {
+        type: "heading2",
         text: "Hvad koster en LCA-beregning?",
       },
       {
         type: "paragraph",
-        text: "Prisen for en LCA-beregning afhænger af projektets omfang og kompleksitet, særligt antallet af konstruktionstyper og hvilket grænseværdikrav der gælder, ikke af arealet alene. For et typisk [enfamiliehus](/lca-beregning/enfamiliehus) ligger en komplet beregning omkring 5.000-7.000 kr ekskl. moms. A4/A5-beregning og dokumentation er inkluderet. Vi giver fast tilbud inden for 24 timer efter modtagelse af tegninger. Se [hvad en LCA-beregning koster](/blog/lca-beregning-pris) for en fuld gennemgang af priser og hvad der påvirker dem.",
-      },
-      {
-        type: "paragraph",
-        text: "Til sammenligning ligger de fleste konkurrenter højere, især de store rådgivende ingeniørfirmaer. Vores priser er lave fordi vi er specialiseret udelukkende i LCA for byggeri, hvilket giver lavere overhead og en mere fokuseret proces.",
+        text: "Prisen for en LCA-beregning følger bygningstype og opvarmet areal og starter fra 4.000 kr ekskl. moms. For et [enfamiliehus](/lca-beregning/enfamiliehus) er det boligens opvarmede areal, der sætter prisen. A4/A5-beregning og dokumentation er inkluderet. Vi giver fast tilbud inden for 24 timer efter modtagelse af tegninger. Se [hvad en LCA-beregning koster](/blog/lca-beregning-pris) for en fuld gennemgang af priser og hvad der påvirker dem.",
       },
       {
         type: "heading2",
@@ -607,6 +620,11 @@ export const blogPosts: BlogPost[] = [
         question: "Skal LCA-beregningen opdateres efter byggeriet?",
         answer:
           "Ja. LCA-rapporten til kommunen skal afspejle det faktisk byggede, ikke kun det projekterede. Det betyder at beregningen skal opdateres med faktiske mængder ved færdigmelding. Hos Din LCA Hjælper er denne opdatering inkluderet i prisen.",
+      },
+      {
+        question: "Hvordan indgår et præfabrikeret badeværelse i LCA-beregningen?",
+        answer:
+          "Som resten af bygningen: modulets bygningsdele tælles med efter BR18 Bilag 2, tabel 6. Mængderne hentes typisk fra leverandørens data, fordi modellen sjældent viser modulet lag for lag, og en gyldig EPD fra leverandøren kan bruges i stedet for de generiske data.",
       },
       {
         question: "Hvad er forskellen på LCA og energirammeberegning?",
