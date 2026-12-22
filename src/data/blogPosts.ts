@@ -566,11 +566,11 @@ export const blogPosts: BlogPost[] = [
       },
       {
         type: "paragraph",
-        text: "Et præfabrikeret badeværelse indgår i LCA-beregningen efter de samme regler som resten af bygningen. Det er de bygningsdele, BR18 § 297, stk. 6 og Bilag 2, tabel 6 omfatter, der skal med, uanset om de er bygget på pladsen eller leveret som færdigt modul.",
+        text: "Et præfabrikeret badeværelse følger de samme regler som resten af bygningen, uanset om det er bygget på pladsen eller leveret som færdigt modul. Det er BR18 § 297, stk. 6 og Bilag 2, tabel 6, der afgør, hvad der skal med. Vægge, dæk, gulvopbygning, fliser, maling, vandrør og afløbsledninger tæller med. Toilet, håndvask, badekar, bruser, gulvafløb og fast inventar gør ikke.",
       },
       {
         type: "paragraph",
-        text: "Forskellen ligger i mængdeopgørelsen. Tegninger og BIM-model viser sjældent et badeværelsesmodul lag for lag, så SBi-anvisning 283 anbefaler at supplere med leverandørens data, hvor modellen ikke er retvisende. Det gælder også andre sammensatte elementer som skeletvægge, trapper og altaner. Det er den indbyggede mængde, der tæller, så leverede mængder kan bruges fratrukket affald og overskud.",
+        text: "Forskellen ligger i mængdeopgørelsen. Efter Bygningsreglementets vejledning (afsnit 1.4.5) kan badekabiner, der leveres som system, opgøres pr. styk. Tegninger og BIM-model viser sjældent et badeværelsesmodul lag for lag, så SBi-anvisning 283 anbefaler at supplere med leverandørens data, hvor modellen ikke er retvisende. Det gælder også andre sammensatte elementer som skeletvægge, trapper og altaner. Det er den indbyggede mængde, der tæller, så leverede mængder kan bruges fratrukket affald og overskud.",
       },
       {
         type: "paragraph",
@@ -624,7 +624,7 @@ export const blogPosts: BlogPost[] = [
       {
         question: "Hvordan indgår et præfabrikeret badeværelse i LCA-beregningen?",
         answer:
-          "Som resten af bygningen: modulets bygningsdele tælles med efter BR18 Bilag 2, tabel 6. Mængderne hentes typisk fra leverandørens data, fordi modellen sjældent viser modulet lag for lag, og en gyldig EPD fra leverandøren kan bruges i stedet for de generiske data.",
+          "Efter de samme regler som resten af bygningen: BR18 Bilag 2, tabel 6 afgør, hvad der tæller med. Vægge, gulv, fliser og rør skal med, mens toilet, håndvask, bruser og inventar ikke skal. Mængderne hentes typisk fra leverandørens data, og en gyldig EPD kan bruges i stedet for de generiske data.",
       },
       {
         question: "Hvad er forskellen på LCA og energirammeberegning?",
