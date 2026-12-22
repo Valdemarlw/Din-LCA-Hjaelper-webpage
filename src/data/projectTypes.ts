@@ -243,7 +243,7 @@ export const projectTypes: ProjectType[] = [
     content: [
       {
         type: "paragraph",
-        text: "Kontorer, handel, lager og lignende erhvervsbyggeri skal overholde en [grænseværdi](/ordbog/graensevaerdi) på 7,5 kg CO₂e/m²/år efter [BR18](/ordbog/br18). Byggeprocessen (A4+A5) har en separat grænse på 1,5. Kravet gælder for alt nybyggeri, og uopvarmede lagerbygninger og haller over 50 m² etageareal er også omfattet.",
+        text: "Kontorer, handel, lager og lignende erhvervsbyggeri skal overholde en [grænseværdi](/ordbog/graensevaerdi) på 7,5 kg CO₂e/m²/år efter [BR18](/ordbog/br18). Byggeprocessen (A4+A5) har en separat grænse på 1,5. Kravet gælder for alt nybyggeri, og uopvarmede lagerbygninger og haller på 50 m² etageareal eller derover er også omfattet.",
       },
       {
         type: "paragraph",
@@ -259,7 +259,7 @@ export const projectTypes: ProjectType[] = [
       },
       {
         type: "paragraph",
-        text: "Uopvarmede bygninger som lagerhaller er også omfattet, hvis de er over 50 m². Uopvarmede bygninger under 50 m² er helt fritaget. Grænsen gælder uanset om bygningen er opvarmet eller ej.",
+        text: "Uopvarmede bygninger som lagerhaller er også omfattet, hvis de er på 50 m² eller derover. Uopvarmede bygninger under 50 m² er helt fritaget. Grænsen gælder uanset om bygningen er opvarmet eller ej.",
       },
       {
         type: "heading2",
@@ -319,7 +319,7 @@ export const projectTypes: ProjectType[] = [
       {
         question: "Gælder kravet også for uopvarmede haller og lagre?",
         answer:
-          "Ja. Fra juli 2025 er uopvarmede bygninger over 50 m² omfattet af LCA-kravet og skal overholde grænseværdien 7,5 kg CO₂e/m²/år. Bygninger under 50 m² er fritaget.",
+          "Ja. Fra juli 2025 er uopvarmede bygninger på 50 m² eller derover omfattet af LCA-kravet og skal overholde grænseværdien 7,5 kg CO₂e/m²/år. Bygninger under 50 m² er fritaget.",
       },
       {
         question: "Hvad er forskellen på erhverv og 'øvrigt nybyggeri'?",

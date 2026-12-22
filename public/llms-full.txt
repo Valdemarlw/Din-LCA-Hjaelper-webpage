@@ -16,7 +16,7 @@ Vi håndterer hele LCA-beregningen, fra tidlig fase til myndighedsklar rapport, 
 
 ### Hvorfor LCA-beregning ikke er til at komme udenom
 
-**Det er lovpligtigt.** Alle nye opvarmede byggerier kræver en LCA-beregning efter BR18, uanset størrelse. Kravet gælder også uopvarmede bygninger over 50 m², alle tilbygninger til erhverv og etageboliger, og tilbygninger til enfamiliehuse, rækkehuse og sommerhuse fra 250 m². Uden den, ingen ibrugtagningstilladelse.
+**Det er lovpligtigt.** Alle nye opvarmede byggerier kræver en LCA-beregning efter BR18, uanset størrelse. Kravet gælder også uopvarmede bygninger på 50 m² eller derover, alle tilbygninger til erhverv og etageboliger, og tilbygninger til enfamiliehuse, rækkehuse og sommerhuse fra 250 m². Uden den, ingen ibrugtagningstilladelse.
 
 **Det kræver specialviden.** En korrekt LCA kræver faglig indsigt i materialer, konstruktioner og lovkrav, samt kendskab til de rette beregningsværktøjer og hvordan de bruges. Det er ikke noget man bare lige gør.
 
@@ -69,7 +69,7 @@ Send os dine tegninger, så giver vi en pris.
 En LCA-beregning (livscyklusvurdering) opgør et byggeris samlede miljøpåvirkning over hele dets levetid, fra materialeproduktion til nedrivning. Beregningen er lovpligtig efter BR18 og dokumenterer bl.a. CO₂-udledning pr. m² pr. år. Resultatet afleveres som en rapport til kommunen sammen med færdigmeldingen.
 
 **Hvornår er LCA-beregning lovpligtigt?**
-Alle nye opvarmede byggerier skal have en LCA-beregning uanset størrelse. For uopvarmede bygninger gælder kravet ved arealer over 50 m². Tilbygninger til erhverv og etageboliger er omfattet uanset størrelse, tilbygninger til enfamiliehuse, rækkehuse og sommerhuse fra 250 m². Kravet følger af BR18 og skal dokumenteres ved færdigmelding for at opnå ibrugtagningstilladelse.
+Alle nye opvarmede byggerier skal have en LCA-beregning uanset størrelse. For uopvarmede bygninger gælder kravet ved arealer på 50 m² eller derover. Tilbygninger til erhverv og etageboliger er omfattet uanset størrelse, tilbygninger til enfamiliehuse, rækkehuse og sommerhuse fra 250 m². Kravet følger af BR18 og skal dokumenteres ved færdigmelding for at opnå ibrugtagningstilladelse.
 
 **Hvad koster en LCA-beregning?**
 Et komplet enfamiliehus eller sommerhus koster typisk 5.000-7.000 kr. ekskl. moms. Rækkehuse og flerboligbyggeri starter ved 8.000 kr. ekskl. moms og prissættes manuelt. A4 og A5 er inkluderet. Send os dine tegninger, så giver vi et fast tilbud inden for 24 timer.
@@ -145,7 +145,7 @@ Referencetabel med alle BR18-grænseværdier fra juli 2025: sommerhuse <150 m² 
 Vejledende priser ekskl. moms for en komplet beregning: enfamiliehus 5.000-7.000 kr, sommerhus 5.000-7.000 kr, rækkehuse og flerboligbyggeri fra 8.000 kr med manuelt tilbud, lager/hal 5.500-9.500 kr, kontor/etage 8.000-12.500 kr, store eller komplekse projekter individuelt tilbud. Prisen afhænger af projektets omfang og kompleksitet (antal konstruktionstyper og grænseværdikrav), ikke af arealet alene. LCA Komplet er standard, og vi trækker mængderne ud af tegninger eller Revit. LCA Direkte kan give op til 1.000 kr i afslag, når kunden leverer et struktureret mængdeudtræk, som vi har gennemgået og bekræftet. Inkluderet: hotspot-analyse, materialeoptimering, A4/A5-beregning med generiske forudsætninger tidligt i projektet, opdatering med endelige mængder og registreret byggepladsforbrug ved færdigmelding samt myndighedsklar rapport.
 
 ### Hvornår er en LCA-beregning lovpligtig? Bygningstyper og arealgrænser
-Lovpligtig for stort set alt nybyggeri samt uopvarmede bygninger over 50 m². Tilbygninger til erhverv og etageboliger er omfattet uanset størrelse; tilbygninger til enfamiliehuse, rækkehuse og sommerhuse kun fra 250 m² opvarmet etageareal. Der er ingen 1.000 m²-grænse længere (afskaffet 1. juli 2025). Vigtig skelnen: §297 er beregningspligten, §298 er grænseværdien. Samfundskritiske bygninger (industriproduktion, energi-/vand-/affaldsforsyning, hospitaler, fængsler, forsvarets operative bygninger) skal beregne, men er undtaget grænseværdien. Helt undtaget: uopvarmet under 50 m², boligtilbygninger under 250 m², transportable og midlertidige konstruktioner samt renoveringer. Mangler beregningen, kan kommunen nægte ibrugtagningstilladelse.
+Lovpligtig for stort set alt nybyggeri samt uopvarmede bygninger på 50 m² eller derover. Tilbygninger til erhverv og etageboliger er omfattet uanset størrelse; tilbygninger til enfamiliehuse, rækkehuse og sommerhuse kun fra 250 m² opvarmet etageareal. Der er ingen 1.000 m²-grænse længere (afskaffet 1. juli 2025). Vigtig skelnen: §297 er beregningspligten, §298 er grænseværdien. Samfundskritiske bygninger (industriproduktion, energi-/vand-/affaldsforsyning, hospitaler, fængsler, forsvarets operative bygninger) skal beregne, men er undtaget grænseværdien. Helt undtaget: uopvarmet under 50 m², boligtilbygninger under 250 m², transportable og midlertidige konstruktioner samt renoveringer. Mangler beregningen, kan kommunen nægte ibrugtagningstilladelse.
 
 ### Sidder du fast i LCAbyg? Sådan får du beregningen igennem til tiden
 Typiske faldgruber i LCAbyg: mængdeopgørelse, materialemapping, EPD-import, A4/A5-data og fejl der ikke flagges af programmet. Det betaler sig at få hjælp ved 1-3 projekter om året, ved tæt deadline, eller hvis man er gået i stå. Din LCA Hjælper kan overtage en påbegyndt LCAbyg-fil, rette fejl i mængdeopgørelsen og føre projektet i mål; kunden får både den myndighedsklare rapport og selve LCAbyg-filen. Vi bruger selv LCAbyg i alle projekter.
@@ -188,7 +188,7 @@ Grænseværdi: 6,7 kg CO₂e/m²/år (gælder stuehuse, fritliggende enfamiliehu
 Grænseværdi: 4,0 kg CO₂e/m²/år for sommerhuse, campinghytter og ferieboliger under 150 m². Ferieboliger over 150 m² følger 6,7-grænsen. A4+A5-grænse: 1,5. Strengeste krav i BR18. Kræver typisk lette trækonstruktioner og alternative funderingsløsninger. Tilbygninger under 250 m² er fritaget.
 
 ### Erhverv og kontor
-Grænseværdi: 7,5 kg CO₂e/m²/år for kontorer, handel, lager og lignende. A4+A5-grænse: 1,5. Uopvarmede lagerbygninger over 50 m² er også omfattet. Ingen bagatelgrænse for tilbygninger (gælder uanset størrelse). Typiske hotspots: bærende betonkonstruktioner, facadeløsninger, parkeringskældre.
+Grænseværdi: 7,5 kg CO₂e/m²/år for kontorer, handel, lager og lignende. A4+A5-grænse: 1,5. Uopvarmede lagerbygninger på 50 m² eller derover er også omfattet. Ingen bagatelgrænse for tilbygninger (gælder uanset størrelse). Typiske hotspots: bærende betonkonstruktioner, facadeløsninger, parkeringskældre.
 
 ---
 

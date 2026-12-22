@@ -71,7 +71,7 @@ Din LCA Hjælper drives af Valdemar Løvschal Wernblad og betjener arkitekter, i
 Komplet FAQ: [https://dinlcahjælper.dk/faq](https://dinlcahjælper.dk/faq)
 
 - Hvad er en LCA-beregning? En livscyklusvurdering der opgør et byggeris samlede miljøpåvirkning over hele dets levetid. Lovpligtig efter BR18.
-- Hvornår er LCA-beregning lovpligtigt? Alle nye opvarmede byggerier uanset størrelse, uopvarmede bygninger over 50 m², alle tilbygninger til erhverv og etageboliger, og tilbygninger til enfamiliehuse, rækkehuse og sommerhuse fra 250 m². Undtaget: uopvarmede <50 m², boligtilbygninger <250 m², transportable konstruktioner, midlertidige pavilloner, landbrugsbygninger, renoveringer.
+- Hvornår er LCA-beregning lovpligtigt? Alle nye opvarmede byggerier uanset størrelse, uopvarmede bygninger på 50 m² eller derover, alle tilbygninger til erhverv og etageboliger, og tilbygninger til enfamiliehuse, rækkehuse og sommerhuse fra 250 m². Undtaget: uopvarmede <50 m², boligtilbygninger <250 m², transportable konstruktioner, midlertidige pavilloner, landbrugsbygninger, renoveringer.
 - Hvad koster det? Et komplet enfamiliehus eller sommerhus koster typisk 5.000-7.000 kr. ekskl. moms. Rækkehuse starter ved 8.000 kr. og prissættes manuelt. Send tegninger for et fast tilbud inden 24 timer.
 - Hvor lang tid tager det? Typisk 1-2 uger fra modtagelse af projektmateriale.
 - Hvad er A4- og A5-faserne? A4 = transport til byggeplads. A5 = energi, brændstof, spild og affald under opførelse. Separat grænseværdi 1,5 kg CO₂e/m²/år. Tidligt bruger vi dokumenterede generiske forudsætninger. Ved færdigmelding opdaterer vi med endelige mængder og byggepladsens registrerede forbrug.

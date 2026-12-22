@@ -220,7 +220,7 @@ export const faqCategories: FAQCategory[] = [
       {
         question: "Gælder LCA-krav for uopvarmede bygninger?",
         answer:
-          "Ja, uopvarmede bygninger over 50 m² (fx lagerhaller og parkeringshuse) er fuldt ud omfattet af klimakravene fra 1. juli 2025. Et uopvarmet lager får grænseværdien 7,5, mens et parkeringshus falder under øvrigt med 8,0. For disse bygninger sættes driftsenergien (B6) til 0 i beregningen.",
+          "Ja, uopvarmede bygninger på 50 m² eller derover (fx lagerhaller og parkeringshuse) er fuldt ud omfattet af klimakravene fra 1. juli 2025. Et uopvarmet lager får grænseværdien 7,5, mens et parkeringshus falder under øvrigt med 8,0. For disse bygninger sættes driftsenergien (B6) til 0 i beregningen.",
       },
       {
         question: "Hvad er grænseværdien for etageboliger og kontor?",
