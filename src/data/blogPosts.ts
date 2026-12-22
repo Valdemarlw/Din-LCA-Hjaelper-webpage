@@ -318,7 +318,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         type: "paragraph",
-        text: "LCA-dokumentationen kontrolleres ved færdigmelding. Mangler beregningen, eller overskrider den grænseværdien, kan kommunen nægte ibrugtagningstilladelse. Byggeriet betragtes som ulovligt, indtil forholdet er lovliggjort. Myndighederne fører tilsyn via stikprøver, og manglende eller fejlagtig dokumentation kan udløse bøde.",
+        text: "Før ibrugtagningstilladelsen kontrollerer kommunen, at dokumentationen og de krævede erklæringer er afleveret (§ 43). Selve indholdet kontrolleres ved stikprøve bagefter (§ 46). Mangler beregningen, eller er grænseværdien overskredet, er byggeriet ulovligt, indtil forholdet er lovliggjort, og det kan straffes med bøde.",
       },
       {
         type: "paragraph",
@@ -347,7 +347,7 @@ export const blogPosts: BlogPost[] = [
       {
         question: "Skal et uopvarmet lager have en LCA-beregning?",
         answer:
-          "Ja, hvis det er 50 m² eller derover. Uopvarmede bygninger på 50 m² eller derover er omfattet og skal overholde grænseværdien 7,5 kg CO₂e/m²/år for et lager eller 8,0 for et parkeringshus. For uopvarmede bygninger sættes driftsenergien (B6) til 0 i beregningen. Uopvarmede bygninger under 50 m² er helt fritaget.",
+          "Ja, hvis det er 50 m² eller derover. Uopvarmede bygninger på 50 m² eller derover er omfattet og skal overholde grænseværdien 7,5 kg CO₂e/m²/år for et lager eller 8,0 for et parkeringshus. For uopvarmede bygninger kan driftsenergien (B6) sættes til 0 i beregningen. Uopvarmede bygninger under 50 m² er helt fritaget.",
       },
       {
         question: "Er der stadig en 1.000 m²-grænse?",
