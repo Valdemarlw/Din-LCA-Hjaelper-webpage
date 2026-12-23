@@ -25,6 +25,11 @@ export const faqCategories: FAQCategory[] = [
           "En LCA-rapport indeholder bygningens samlede klimapåvirkning opgjort i kg CO₂-ækvivalenter pr. m² pr. år over en 50-årig betragtningsperiode. Rapporten skal opsplitte resultaterne i separate værdier for faserne A1-A3, A4-A5, B4, B6, C3-C4 og D. Derudover indeholder den typisk en hotspot-analyse der viser, hvilke bygningsdele der bidrager mest til klimabelastningen.",
       },
       {
+        question: "Hvilke faser indgår i en LCA-beregning?",
+        answer:
+          "En LCA-beregning efter BR18 følger bygningens livscyklus gennem fem faser. Produktfasen er modul A1-A3: råmaterialer, transport og fremstilling. Byggeprocessen er A4, transport til og fra byggepladsen, og A5, opførelse og montering. Brugsfasen er B4, udskiftning af materialer, og B6, energiforbrug til drift. Endt levetid er C3, forbehandling af affald, og C4, bortskaffelse. Efter levetiden kommer modul D, potentialet for genbrug og genanvendelse. Alle moduler indgår i beregningen, men de testes forskelligt: grænseværdien for bygningen omfatter A1-A3, B4, B6 og C3-C4, byggeprocessen A4-A5 har sin egen grænse på 1,5 kg CO₂e/m²/år, og modul D rapporteres uden at tælle med i nogen af grænserne.",
+      },
+      {
         question: "Hvad er forskellen på LCA-screening og fuld LCA?",
         answer:
           "En LCA-screening er en tidlig beregning baseret på foreløbige projektdata, der giver et estimat af klimapåvirkningen og identificerer hotspots. En fuld LCA er den endelige beregning baseret på as-built data, altså de faktiske materialer og mængder i det færdige byggeri. Den fulde LCA er den, der indsendes til kommunen ved færdigmelding.",
