@@ -28,3 +28,19 @@ describe("price article matches the price formula", () => {
     expect(text).toMatch(/bygningstype og opvarmet areal/);
   });
 });
+
+// The intro article also talks about price; it must not contradict the formula.
+describe("intro article price paragraph matches the price formula", () => {
+  const post = getBlogPost("hvad-er-lca-beregning")!;
+  const text = post.content.map((s) => [s.text ?? "", ...(s.items ?? [])].join("\n")).join("\n");
+  const floor = GULV.toLocaleString("da-DK");
+
+  it("does not claim that area does not set the price", () => {
+    expect(text).not.toMatch(/ikke af arealet/);
+  });
+
+  it("states the floor price and that price follows building type and heated area", () => {
+    expect(text).toContain(`fra ${floor} kr`);
+    expect(text).toMatch(/bygningstype og opvarmet areal/);
+  });
+});
