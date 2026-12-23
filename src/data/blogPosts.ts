@@ -192,16 +192,17 @@ export const blogPosts: BlogPost[] = [
   // ─── Post: Hvornår er en LCA-beregning lovpligtig? ───
   {
     slug: "hvornaar-er-lca-lovpligtig",
-    title: "Hvornår er en LCA-beregning lovpligtig? Bygningstyper og arealgrænser",
-    metaTitle: "Hvornår er en LCA-beregning lovpligtig?",
+    title: "Hvornår skal der laves en LCA-beregning? Lovkrav, bygningstyper og undtagelser",
+    metaTitle: "Hvornår skal der laves en LCA-beregning?",
     description:
-      "Skal dit byggeri have en LCA-beregning efter BR18? Se hvilke bygningstyper og arealgrænser der er omfattet, hvilke undtagelser der gælder, og hvad der sker, hvis beregningen mangler.",
+      "Hvornår skal der laves en LCA-beregning efter BR18? Se hvilke bygningstyper og arealgrænser der er omfattet, hvornår i byggesagen beregningen skal afleveres, og hvilke undtagelser der gælder.",
     date: "2026-06-22",
+    updated: "2026-12-21",
     readingTime: "6 min",
     content: [
       {
         type: "paragraph",
-        text: "En LCA-beregning er lovpligtig for stort set alt nybyggeri i Danmark efter [BR18](/ordbog/br18), og kravet gælder også de fleste tilbygninger. Men der findes vigtige undtagelser, og der er forskel på, om dit projekt skal lave en beregning, og om det skal overholde en grænseværdi. I denne artikel gennemgår vi reglerne bygningstype for bygningstype, og du kan tjekke dit eget projekt på sekunder med vores [BR18-tjekker](/vaerktoejer/br18-tjekker).",
+        text: "Der skal laves en LCA-beregning, når du opfører nybyggeri eller en tilbygning, der er omfattet af [BR18](/ordbog/br18). Det gælder stort set alt nybyggeri i Danmark og de fleste tilbygninger. Beregningen afleveres ved færdigmelding og skal vise det færdige byggeri, men den bør startes i projekteringen, mens materialerne stadig kan ændres. Der findes vigtige undtagelser, og der er forskel på, om dit projekt skal lave en beregning, og om det skal overholde en grænseværdi. I denne artikel gennemgår vi reglerne bygningstype for bygningstype, og du kan tjekke dit eget projekt på sekunder med vores [BR18-tjekker](/vaerktoejer/br18-tjekker).",
       },
       {
         type: "heading2",
@@ -234,7 +235,7 @@ export const blogPosts: BlogPost[] = [
         type: "list",
         items: [
           "Alt nyt opvarmet byggeri, uanset størrelse",
-          "Uopvarmede bygninger over 50 m² (fx lagerhaller og parkeringshuse)",
+          "Uopvarmede bygninger på 50 m² eller derover (fx lagerhaller og parkeringshuse)",
           "Tilbygninger til erhverv og etageboliger, uanset størrelse",
           "Tilbygninger til enfamiliehuse, rækkehuse og sommerhuse, men kun fra 250 m² opvarmet etageareal og opefter",
         ],
@@ -280,11 +281,28 @@ export const blogPosts: BlogPost[] = [
           "Tilbygninger under 250 m² til enfamiliehuse, rækkehuse, stuehuse og sommerhuse",
           "Transportable konstruktioner og midlertidige, flytbare pavilloner",
           "Almindelige ombygninger og renoveringer af eksisterende byggeri",
+          "Landbrugets avls- og driftsbygninger samt væksthuse, som slet ikke er omfattet af BR18's kapitel om klimapåvirkning",
         ],
       },
       {
         type: "paragraph",
         text: "En vigtig nuance: undtagelsen for tilbygninger under 250 m² gælder kun boliger og ferieboliger. En tilbygning til et kontor eller en etagebolig er omfattet, uanset hvor lille den er.",
+      },
+      {
+        type: "heading2",
+        text: "Hvornår i byggesagen skal LCA-beregningen laves?",
+      },
+      {
+        type: "paragraph",
+        text: "LCA-beregningen hører til færdigmeldingen, ikke til ansøgningen om byggetilladelse. BR18 § 10, der opregner hvad en byggeansøgning skal indeholde, nævner ikke klimapåvirkning. Dokumentationen sendes til kommunen ved færdigmelding efter § 40 og skal vise den bygning, der faktisk er opført.",
+      },
+      {
+        type: "paragraph",
+        text: "Hvilke regler beregningen skal følge, afgøres af den dato, ansøgningen om byggetilladelse blev indsendt, ikke af hvornår beregningen laves. Kommunen kontrollerer bagefter en stikprøve på 10 % af de sager, der får ibrugtagningstilladelse. Enfamiliehuse, dobbelthuse, rækkehuse og sommerhuse er undtaget fra stikprøvekontrollen, men ikke fra kravet om beregningen.",
+      },
+      {
+        type: "paragraph",
+        text: "I praksis skal beregningen startes længe før færdigmeldingen. Grænseværdien skal holde for den færdige bygning, og en for høj klimapåvirkning kan sjældent rettes, når materialerne er bygget ind. Lav derfor en første beregning i projekteringen, mens konstruktioner og materialer kan nå at blive ændret, og opdatér den til det udførte byggeri ved færdigmelding.",
       },
       {
         type: "heading2",
@@ -300,7 +318,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         type: "paragraph",
-        text: "LCA-dokumentationen kontrolleres ved færdigmelding. Mangler beregningen, eller overskrider den grænseværdien, kan kommunen nægte ibrugtagningstilladelse. Byggeriet betragtes som ulovligt, indtil forholdet er lovliggjort. Myndighederne fører tilsyn via stikprøver, og manglende eller fejlagtig dokumentation kan udløse bøde.",
+        text: "Før ibrugtagningstilladelsen kontrollerer kommunen, at dokumentationen og de krævede erklæringer er afleveret (§ 43). Selve indholdet kontrolleres ved stikprøve bagefter (§ 46). Mangler beregningen, eller er grænseværdien overskredet, er byggeriet ulovligt, indtil forholdet er lovliggjort, og det kan straffes med bøde.",
       },
       {
         type: "paragraph",
@@ -329,7 +347,7 @@ export const blogPosts: BlogPost[] = [
       {
         question: "Skal et uopvarmet lager have en LCA-beregning?",
         answer:
-          "Ja, hvis det er over 50 m². Uopvarmede bygninger over 50 m² er omfattet og skal overholde grænseværdien 7,5 kg CO₂e/m²/år for et lager eller 8,0 for et parkeringshus. For uopvarmede bygninger sættes driftsenergien (B6) til 0 i beregningen. Uopvarmede bygninger under 50 m² er helt fritaget.",
+          "Ja, hvis det er 50 m² eller derover. Uopvarmede bygninger på 50 m² eller derover er omfattet og skal overholde grænseværdien 7,5 kg CO₂e/m²/år for et lager eller 8,0 for et parkeringshus. For uopvarmede bygninger kan driftsenergien (B6) sættes til 0 i beregningen. Uopvarmede bygninger under 50 m² er helt fritaget.",
       },
       {
         question: "Er der stadig en 1.000 m²-grænse?",
