@@ -545,7 +545,7 @@ export const blogPosts: BlogPost[] = [
         type: "list",
         items: [
           "Alle nye opvarmede byggerier, uanset størrelse",
-          "Uopvarmede bygninger over 50 m²",
+          "Uopvarmede bygninger på 50 m² eller derover",
           "Tilbygninger til etageboliger, kontorer og institutioner, uanset størrelse",
           "Tilbygninger til enfamiliehuse, rækkehuse og sommerhuse, over 250 m²",
         ],

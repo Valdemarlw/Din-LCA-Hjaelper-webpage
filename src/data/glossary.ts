@@ -247,7 +247,7 @@ export const glossaryTerms: GlossaryTerm[] = [
       },
       {
         type: "paragraph",
-        text: "Fra 1. juli 2025 er LCA-beregning lovpligtigt for stort set alt nybyggeri, uopvarmede bygninger over 50 m² samt tilbygninger (med undtagelse af boligtilbygninger under 250 m²). Uden godkendt LCA-rapport kan kommunen nægte ibrugtagningstilladelse. Læs mere om de [nye klimakrav](/blog/klimakrav-2025).",
+        text: "Fra 1. juli 2025 er LCA-beregning lovpligtigt for stort set alt nybyggeri, uopvarmede bygninger på 50 m² eller derover samt tilbygninger (med undtagelse af boligtilbygninger under 250 m²). Uden godkendt LCA-rapport kan kommunen nægte ibrugtagningstilladelse. Læs mere om de [nye klimakrav](/blog/klimakrav-2025).",
       },
     ],
     faqs: [

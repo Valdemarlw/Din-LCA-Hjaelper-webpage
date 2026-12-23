@@ -385,7 +385,7 @@ export const referenceProjects: ReferenceProject[] = [
       {
         question: "Kræver uopvarmede lagerhaller også LCA?",
         answer:
-          "Ja. Fra juli 2025 er alle uopvarmede bygninger over 50 m² omfattet af LCA-kravet og skal overholde grænseværdien på 7,5 kg CO₂e/m²/år.",
+          "Ja. Fra juli 2025 er alle uopvarmede bygninger på 50 m² eller derover omfattet af LCA-kravet og skal overholde grænseværdien på 7,5 kg CO₂e/m²/år.",
       },
       {
         question: "Hvad koster en LCA-beregning for en lagerhal?",
