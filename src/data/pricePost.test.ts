@@ -27,6 +27,16 @@ describe("price article matches the price formula", () => {
   it("says the price follows building type and heated area", () => {
     expect(text).toMatch(/bygningstype og opvarmet areal/);
   });
+
+  it("shows every price in the table both excl. and incl. 25 % VAT", () => {
+    const table = post.content.find((s) => s.type === "table")!;
+    const numbers = (cell: string) =>
+      [...cell.matchAll(/\d+\.\d{3}/g)].map(([n]) => Number(n.replace(".", "")));
+    expect(table.headers).toEqual(["Bygningstype", "Ekskl. moms", "Inkl. moms"]);
+    for (const [, excl, incl] of table.rows!) {
+      expect(numbers(incl)).toEqual(numbers(excl).map((n) => n * 1.25));
+    }
+  });
 });
 
 // The intro article also talks about price; it must not contradict the formula.
