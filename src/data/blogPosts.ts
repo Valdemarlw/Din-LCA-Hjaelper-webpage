@@ -672,11 +672,11 @@ export const blogPosts: BlogPost[] = [
       },
       {
         type: "paragraph",
-        text: "Tallene er i kg CO₂e/m²/år. Kolonnen for 2025 er de grænser, der gælder nu efter BR18 § 298. Kolonnen for 2027 er pejlemærker fra Social- og Boligstyrelsen, og styrelsen skriver selv, at de ikke er endeligt besluttet:",
+        text: "Tallene er i kg CO₂e/m²/år. Første kolonne er de grænser, der gælder nu efter BR18 § 298. Anden kolonne er pejlemærker fra Social- og Boligstyrelsen, og styrelsen skriver selv, at de ikke er endeligt besluttet:",
       },
       {
         type: "table",
-        headers: ["Bygningstype", "Gælder nu", "Pejlemærke 2027"],
+        headers: ["Bygningstype", "Nu", "Pejlemærke 2027"],
         rows: [
           ["Sommerhuse under 150 m²", "4,0", "3,6"],
           ["Enfamiliehuse, rækkehuse og sommerhuse fra 150 m²", "6,7", "6,0"],
