@@ -914,8 +914,8 @@ export const blogPosts: BlogPost[] = [
     description:
       "A4 og A5 i LCA er byggeprocessen: transport til pladsen og energi, spild og affald på pladsen. Grænsen er 1,5 kg CO₂e/m²/år samlet. Sådan dokumenterer du dem.",
     date: "2026-04-02",
-    updated: "2026-11-16",
-    readingTime: "5 min",
+    updated: "2026-12-28",
+    readingTime: "7 min",
     content: [
       {
         type: "paragraph",
@@ -964,6 +964,66 @@ export const blogPosts: BlogPost[] = [
       {
         type: "paragraph",
         text: "Bemærk at vandforbrug på byggepladsen er undtaget fra A5, og at energiforbrug fra maskiner under 1 ton kan udelades. A5-data kræver typisk input fra hovedentreprenøren og underentreprenørerne. Det er her de fleste projekter møder udfordringer, mange entreprenører er ikke vant til at registrere og rapportere disse data systematisk.",
+      },
+      {
+        type: "heading2",
+        text: "Standardværdier for A4 og A5 i BR18",
+      },
+      {
+        type: "paragraph",
+        text: "Hovedreglen er, at forbruget til transport og byggeplads måles. For transporten må du i stedet bruge standardværdierne i BR18's bilag 2, tabel 10. Her er de faste poster, som lægges til pr. m² om året:",
+      },
+      {
+        type: "table",
+        headers: ["Post", "Modul", "kg CO₂e/m²/år"],
+        rows: [
+          ["Transport af overskudsmaterialer og emballage", "A4", "0,02"],
+          ["Terminalprocesser (omlastning og oplagring)", "A4", "0,02"],
+          ["Transport af materiel til og fra pladsen", "A4", "0,02"],
+          ["Bortkørsel af jord, som er affald", "A5", "0,06"],
+          ["Bortkørsel af byggeaffald", "A5", "0,06"],
+          ["I alt", "A4 og A5", "0,18"],
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Bruger du alle fem, er 12 % af grænsen på 1,5 brugt, før det første materiale er kørt til pladsen. Terminalprocesser skal altid med, også når resten af transporten er målt.",
+      },
+      {
+        type: "paragraph",
+        text: "Selve materialetransporten regnes pr. kg materiale. Tabel 10 har 35 værdier, blandt andet disse:",
+      },
+      {
+        type: "table",
+        headers: ["Materiale (transport, A4)", "kg CO₂e pr. kg"],
+        rows: [
+          ["Fabriksbeton", "0,0024"],
+          ["Mursten", "0,0045"],
+          ["Konstruktionstræ", "0,0074"],
+          ["Mineraluld", "0,0196"],
+        ],
+      },
+      {
+        type: "heading2",
+        text: "Byggeaffald i A5: blandet affald koster mest",
+      },
+      {
+        type: "paragraph",
+        text: "Behandling af byggeaffald regnes også pr. kg, og her er forskellen stor. Værdierne står i bilag 2, tabel 11:",
+      },
+      {
+        type: "table",
+        headers: ["Affald (behandling, A5)", "kg CO₂ pr. kg"],
+        rows: [
+          ["Træaffald", "0,14"],
+          ["Betonaffald", "0,17"],
+          ["Gipsaffald", "0,33"],
+          ["Plastikaffald", "5,17"],
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Blandes affaldet i samme container, skal hele mængden regnes med den højeste værdi af de blandede typer. Et tænkt eksempel for et hus med et referenceareal på 150 m², regnet over 50 år: 900 kg træ og 100 kg plastik i samme container giver 0,69 kg CO₂e/m²/år. Sorteret hver for sig giver det samme affald 0,09 kg CO₂e/m²/år. Sortering på pladsen kan altså afgøre, om grænsen på 1,5 holder.",
       },
       {
         type: "heading2",
@@ -1031,7 +1091,7 @@ export const blogPosts: BlogPost[] = [
       {
         question: "Kan A4/A5-data estimeres, eller skal de måles?",
         answer:
-          "Ja. Den tidlige beregning bruger dokumenterede generiske forudsætninger. Efter byggeriet erstatter vi de foreløbige A5-værdier med det registrerede el-, varme-, gas- og brændstofforbrug og opdaterer de øvrige projektoplysninger.",
+          "Begge dele. Transporten kan regnes med standardværdierne i BR18's bilag 2, tabel 10, mens energiforbruget på byggepladsen skal måles. Den tidlige beregning bruger dokumenterede generiske forudsætninger. Efter byggeriet erstatter vi de foreløbige A5-værdier med det registrerede el-, varme-, gas- og brændstofforbrug og opdaterer de øvrige projektoplysninger.",
       },
       {
         question: "Hvornår skal A4/A5-data indsamles?",
