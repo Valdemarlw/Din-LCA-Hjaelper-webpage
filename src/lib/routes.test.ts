@@ -42,8 +42,8 @@ describe("ALL_ROUTES", () => {
     expect(ALL_ROUTES.length).toBe(new Set(ALL_ROUTES).size);
   });
 
-  it("includes Ternedalen and excludes the redirected Mørkdalvej case route", () => {
-    expect(ALL_ROUTES).toContain("/referenceprojekter/ternedalen-42");
+  it("excludes the redirected Mørkdalvej and Ternedalen case routes", () => {
+    expect(ALL_ROUTES).not.toContain("/referenceprojekter/ternedalen-42");
     expect(ALL_ROUTES).not.toContain("/referenceprojekter/moerkdalvej-6");
   });
 

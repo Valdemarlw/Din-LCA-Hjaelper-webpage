@@ -2,7 +2,7 @@ import { Link } from "react-router-dom";
 import { SectionWrapper } from "../ui/SectionWrapper";
 import { kommatal } from "../../lib/format";
 
-type Stat = { to: number; from?: number; decimals?: number; prefix?: string; suffix?: string };
+type Stat = { to: number; decimals?: number; prefix?: string; suffix?: string };
 
 const cases: {
   slug: string;
@@ -12,16 +12,6 @@ const cases: {
   statLabel: string;
   description: string;
 }[] = [
-  {
-    slug: "ternedalen-42",
-    type: "Sommerhus",
-    location: "Ternedalen",
-    // The number falls from the first QA to the current result, rounded on the card: 6,88 → 3,84.
-    stat: { from: 6.88, to: 3.84, decimals: 2, prefix: "6,88 → " },
-    statLabel: "kg CO₂e/m²/år",
-    description:
-      "En dokumenteret beregnings- og optimeringsrejse med rettelser, EPD'er og tydelige forbehold.",
-  },
   {
     slug: "agavevej-4a",
     type: "Tidlig LCA",
@@ -39,6 +29,15 @@ const cases: {
     statLabel: "margin til grænsen",
     description:
       "Stål og beton dominerede CO₂-regnskabet. Den tidlige analyse gav et klart beslutningsgrundlag.",
+  },
+  {
+    slug: "he-bluhmesvej-67",
+    type: "Lagerhal og kontor",
+    location: "Esbjerg",
+    stat: { to: 2 },
+    statLabel: "bygninger under grænsen",
+    description:
+      "Byggeriet var allerede i gang. EPD-dokumentation af de valgte materialer holdt begge bygninger under 7,5.",
   },
 ];
 
