@@ -135,6 +135,9 @@ Fra 1. juli 2025 gælder nye differentierede grænseværdier: sommerhuse <150 m�
 ### Klimakrav 2027: hvad ved vi om de nye CO₂-grænser i byggeriet?
 Klimakravene strammes efter planen 1. juli 2027. De endelige grænser er ikke offentliggjort (pr. 28. december 2026). Pejlemærker fra Social- og Boligstyrelsen, ikke endeligt besluttet: sommerhuse under 150 m² 3,6, enfamiliehuse, rækkehuse og sommerhuse fra 150 m² 6,0, etageboliger, kontor, handel og lager 6,8, øvrigt nybyggeri 7,2 og byggeprocessen (A4+A5) 1,3 kg CO₂e/m²/år.
 
+### Hvem har ansvaret for LCA-beregningen: bygherre, rådgiver eller entreprenør?
+Bygherren har det endelige ansvar over for kommunen. Typisk laver arkitekten eller ingeniøren beregningen ud fra 3D-model eller tegninger; i totalentreprise står totalentreprenøren normalt for den. Entreprenørerne leverer de faktiske mængder og materialer, så beregningen kan opdateres til det færdige byggeri (som udført), og data til A4 og A5 kommer fra entreprenørerne og deres leverandører. Fordelingen varierer med projektets størrelse og afgøres af kontrakten, også hvem der leverer EPD'er. I projekteringen viser den første beregning, om der er brug for produktspecifikke EPD'er for at holde grænseværdien, og kravene skrives ind i udbudsmaterialet. Private bygherrer må kræve produkter med en produktspecifik EPD; offentlige bygherrer må ifølge Social- og Boligstyrelsen ikke, men kan stille funktionskrav til CO₂.
+
 ### A4 og A5: Dokumentation af byggeprocessens CO₂
 A4 dækker transport af materialer til byggepladsen, og A5 dækker spild, affald og energiforbrug under opførelsen. Fra juli 2025 er der en separat grænse på 1,5 kg CO₂e/m²/år. Tidligt i projektet bruger vi de oplysninger, der findes, og dokumenterede standardforudsætninger for resten. Før den endelige rapport opdaterer vi med de projektdata, vi har fået fra kunden og entreprenøren.
 
