@@ -21,18 +21,14 @@ function readTextFilesRecursively(directory: string): string {
 }
 
 describe("documented website cases", () => {
-  it("publishes the complete Ternedalen calculation journey and caveats", () => {
-    const project = getReferenceProject("ternedalen-42");
-    const content = serializedProject("ternedalen-42");
+  it("does not publish the withdrawn Ternedalen case anywhere", () => {
+    expect(getReferenceProject("ternedalen-42")).toBeUndefined();
 
-    for (const value of ["6,88", "4,38", "3,9837", "3,839", "4,0", "0,161"]) {
-      expect(content).toContain(value);
+    const root = join(__dirname, "..", "..");
+    const liveText = `${readTextFilesRecursively(join(root, "public"))}\n${readTextFilesRecursively(join(root, "src"))}`;
+    for (const withdrawn of ["ternedalen", "3,9837", "3,839"]) {
+      expect(liveText.toLocaleLowerCase("da-DK")).not.toContain(withdrawn);
     }
-    expect(content).toContain("beregnings- og optimeringsrejse");
-    expect(content).toContain("A5");
-    expect(content).toContain("vinduesudskiftning");
-    expect(project?.statusTone).toBe("info");
-    expect(project?.status).toContain("Under grænsen, tidlig fase");
   });
 
   it("does not publish the Mørkdalvej internal QA case anywhere", () => {

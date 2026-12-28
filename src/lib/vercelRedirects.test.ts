@@ -30,4 +30,12 @@ describe("legacy SEO redirects", () => {
       permanent: true,
     });
   });
+
+  it("temporarily redirects the withdrawn Ternedalen case to the reference overview", () => {
+    expect(config.redirects).toContainEqual({
+      source: "/referenceprojekter/ternedalen-42",
+      destination: "/referenceprojekter",
+      permanent: false,
+    });
+  });
 });

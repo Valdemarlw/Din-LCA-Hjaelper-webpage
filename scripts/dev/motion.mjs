@@ -54,7 +54,7 @@ for (const width of [1440, 390]) {
   await refs.scrollIntoViewIfNeeded();
   await settle(page, 3000);
   const stats = await page.locator("a[href^='/referenceprojekter/'] p:nth-of-type(2)").allInnerTexts();
-  check(`[${width}] reference stats settle`, JSON.stringify(stats) === JSON.stringify(["6,88 → 3,839", "72 %", "16 %"]), JSON.stringify(stats));
+  check(`[${width}] reference stats settle`, JSON.stringify(stats) === JSON.stringify(["72 %", "16 %", "2"]), JSON.stringify(stats));
 
   // Nav hides on scroll down, returns on scroll up.
   await page.mouse.move(width / 2, 400);
