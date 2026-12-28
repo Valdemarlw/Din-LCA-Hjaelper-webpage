@@ -932,17 +932,53 @@ export const blogPosts: BlogPost[] = [
   // ─── Post 4: LCA-beregning for sommerhuse ───
   {
     slug: "lca-sommerhuse",
-    title: "LCA-beregning for sommerhuse: udfordringer og løsninger",
+    title: "LCA-beregning for sommerhus: grænseværdi, eksempel og pris",
     metaTitle: "LCA-beregning for sommerhus og grænsen 4,0",
     description:
-      "En LCA-beregning for sommerhus skal vise, at huset holder BR18's grænse på 4,0 kg CO₂e/m²/år under 150 m². Læs om udfordringerne og hvordan du overholder kravet.",
+      "En LCA-beregning for sommerhus skal vise, at huset holder BR18's grænse på 4,0 kg CO₂e/m²/år under 150 m². Se et rigtigt eksempel på 94 m², der gik fra 6,88 til 3,839.",
     date: "2026-04-02",
-    updated: "2026-11-23",
+    updated: "2026-12-28",
     readingTime: "5 min",
     content: [
       {
         type: "paragraph",
         text: "En LCA-beregning for et sommerhus skal dokumentere, at huset holder grænseværdien i BR18. Sommerhuse med under 150 m² opvarmet etageareal har den strengeste grænse: kun 4,0 kg CO₂e/m²/år. Det er 40 % lavere end grænsen for enfamiliehuse (6,7). For arkitekter der projekterer sommerhuse er det afgørende at tænke LCA ind fra første streg, så materialevalg kan tilpasses tidligt i processen. Se hvordan vi laver [LCA-beregning for sommerhuse](/lca-beregning/sommerhus).",
+      },
+      {
+        type: "heading2",
+        text: "Eksempel: LCA-beregning for et sommerhus på 94 m²",
+      },
+      {
+        type: "paragraph",
+        text: "Ternedalen er et sommerhus på 94 m² med grænsen 4,0. Den første beregning viste 6,88 kg CO₂e/m²/år. Efter rettelser i beregningen, nye materialevalg og produktspecifikke [EPD'er](/ordbog/epd) står den på 3,839, altså 0,161 under grænsen:",
+      },
+      {
+        type: "table",
+        headers: ["Trin", "kg CO₂e/m²/år", "Hvad der skete"],
+        rows: [
+          ["Første beregning", "6,88", "Kontrolleret mod projektmaterialet"],
+          ["Første optimeringsrunde", "4,38", "Designvalg, produkter og levetider gennemgået"],
+          ["Rettelser og EPD'er", "3,9837", "Fundament, installationer og levetider rettet, produktdata dokumenteret"],
+          ["Aktuelt scenarie", "3,839", "Valgt isolering lagt ind"],
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Fire bygningsdele fylder mest i det aktuelle resultat:",
+      },
+      {
+        type: "table",
+        headers: ["Bygningsdel", "kg CO₂e/m²/år", "Andel"],
+        rows: [
+          ["Terrændæk", "0,911", "23,7 %"],
+          ["Fundament", "0,447", "11,6 %"],
+          ["Vinduer", "0,304", "7,9 %"],
+          ["Tag", "0,295", "7,7 %"],
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Resultatet er fra den tidlige fase. Beregningen opdateres med de faktiske oplysninger, når huset er bygget. Fordelingen er forskellig fra hus til hus: I den tidlige analyse af [Agavevej](/referenceprojekter/agavevej-4a) stod taget alene for 43 %. Se [hele beregningen for Ternedalen](/referenceprojekter/ternedalen-42) med metode og forbehold.",
       },
       {
         type: "heading2",
@@ -1001,34 +1037,11 @@ export const blogPosts: BlogPost[] = [
       },
       {
         type: "heading2",
-        text: "Eksempel: Typisk CO₂-fordeling i et sommerhus",
+        text: "Hvad koster en LCA-beregning for et sommerhus?",
       },
       {
         type: "paragraph",
-        text: "I et typisk sommerhus på 100-130 m² ser CO₂-fordelingen ofte sådan ud:",
-      },
-      {
-        type: "table",
-        headers: ["Bygningsdel", "Andel af samlet CO₂"],
-        rows: [
-          ["Fundament og terrændæk", "25-35%"],
-          ["Ydervægge inkl. isolering", "20-30%"],
-          ["Tagkonstruktion", "15-25%"],
-          ["Vinduer og døre", "10-15%"],
-          ["Øvrige bygningsdele", "10-15%"],
-        ],
-      },
-      {
-        type: "paragraph",
-        text: "Tallene varierer fra projekt til projekt, og derfor skal projektets egne hotspots styre prioriteringen. I den tidlige [Agavevej-analyse](/referenceprojekter/agavevej-4a) stod taget for 43 %, mens tag, terrændæk og fundament tilsammen stod for 72 %. Analysen dokumenterer prioriteringen, ikke et senere slutresultat.",
-      },
-      {
-        type: "heading2",
-        text: "Få hjælp til LCA for dit sommerhus",
-      },
-      {
-        type: "paragraph",
-        text: "Hos Din LCA Hjælper har vi erfaring med sommerhusprojekter og kender udfordringerne ved den lave grænseværdi. A4/A5-beregning og dokumentation er en del af opgaven. Se vores [service for sommerhuse](/lca-beregning/sommerhus), eller [kontakt os](/kontakt) for et tilbud. En komplet beregning koster typisk 5.000-7.000 kr ekskl. moms.",
+        text: "En komplet LCA-beregning for et sommerhus koster typisk 5.000-7.000 kr ekskl. moms. A4/A5-beregning og dokumentation er en del af opgaven. Se [hvad der påvirker prisen](/blog/lca-beregning-pris), læs om vores [service for sommerhuse](/lca-beregning/sommerhus), eller [send projektmaterialet](/kontakt) og få et fast tilbud inden 24 timer.",
       },
     ],
     faqs: [

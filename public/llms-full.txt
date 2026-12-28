@@ -135,8 +135,8 @@ Fra 1. juli 2025 gælder nye differentierede grænseværdier: sommerhuse <150 m�
 ### A4 og A5: Dokumentation af byggeprocessens CO₂
 A4 dækker transport af materialer til byggepladsen, og A5 dækker spild, affald og energiforbrug under opførelsen. Fra juli 2025 er der en separat grænse på 1,5 kg CO₂e/m²/år. Tidligt i projektet bruger vi de oplysninger, der findes, og dokumenterede standardforudsætninger for resten. Før den endelige rapport opdaterer vi med de projektdata, vi har fået fra kunden og entreprenøren.
 
-### LCA-beregning for sommerhuse: udfordringer og løsninger
-Sommerhuse under 150 m² har den strengeste grænseværdi: 4,0 kg CO₂e/m²/år. Udfordringer: betonfundamenter, tunge ydervægge, tagkonstruktioner. Løsninger: lette trækonstruktioner, skruefundamenter, mineraluld/træfiberisolering, lokale materialer. Typisk CO₂-fordeling: fundament 25-35%, ydervægge 20-30%, tag 15-25%.
+### LCA-beregning for sommerhus: grænseværdi, eksempel og pris
+Sommerhuse under 150 m² har den strengeste grænseværdi: 4,0 kg CO₂e/m²/år. Udfordringer: betonfundamenter, tunge ydervægge, tagkonstruktioner. Løsninger: lette trækonstruktioner, skruefundamenter, mineraluld/træfiberisolering, lokale materialer. Eksempel (Ternedalen, 94 m², tidlig fase): fra 6,88 til 3,839 kg CO₂e/m²/år; terrændæk 23,7 %, fundament 11,6 %, vinduer 7,9 %, tag 7,7 % af det aktuelle resultat.
 
 ### Grænseværdier for CO₂ i byggeri: Komplet oversigt
 Referencetabel med alle BR18-grænseværdier fra juli 2025: sommerhuse <150 m² = 4,0, enfamiliehuse/rækkehuse = 6,7, etageboliger/kontor = 7,5, øvrigt = 8,0, A4+A5 samlet = 1,5 kg CO₂e/m²/år. Hovedgrænsen dækker modulerne A1-A3, B4, B6, C3-C4. Historisk sammenligning (2023-2025: 12,0 kun for bygninger over 1.000 m², under 1.000 m² kun dokumentationskrav, før 2023: ingen krav). Typiske hotspots og optimeringsmuligheder.
