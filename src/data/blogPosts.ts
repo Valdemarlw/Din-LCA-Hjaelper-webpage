@@ -33,12 +33,12 @@ export const blogPosts: BlogPost[] = [
     description:
       "Hvad koster en LCA-beregning efter BR18? Fra 4.000 kr. ekskl. moms. Vejledende priser for bolig, sommerhus og erhverv, hvordan prisen beregnes, og hvordan du får et fast tilbud inden 24 timer.",
     date: "2026-06-22",
-    updated: "2026-11-09",
+    updated: "2026-12-28",
     readingTime: "7 min",
     content: [
       {
         type: "paragraph",
-        text: "En LCA-beregning hos Din LCA Hjælper koster fra 4.000 kr ekskl. moms. Prisen følger bygningstype og opvarmet areal. For et typisk enfamiliehus eller sommerhus ligger en komplet beregning omkring 5.000-7.000 kr ekskl. moms. Rækkehuse og projekter med flere boliger starter ved 8.000 kr og får altid et manuelt tilbud. Det samme gælder store eller komplekse erhvervsprojekter.",
+        text: "En LCA-beregning hos Din LCA Hjælper koster fra 4.000 kr ekskl. moms (5.000 kr inkl. moms). Prisen følger bygningstype og opvarmet areal. For et typisk enfamiliehus eller sommerhus ligger en komplet beregning omkring 5.000-7.000 kr ekskl. moms (6.250-8.750 kr inkl. moms). Rækkehuse og projekter med flere boliger starter ved 8.000 kr ekskl. moms og får altid et manuelt tilbud. Det samme gælder store eller komplekse erhvervsprojekter.",
       },
       {
         type: "heading2",
@@ -46,23 +46,23 @@ export const blogPosts: BlogPost[] = [
       },
       {
         type: "paragraph",
-        text: "Her er et vejledende prisinterval pr. bygningstype for en komplet LCA-beregning. Alle priser er ekskl. moms:",
+        text: "Her er et vejledende prisinterval pr. bygningstype for en komplet LCA-beregning, både ekskl. og inkl. moms:",
       },
       {
         type: "table",
-        headers: ["Bygningstype", "Vejledende pris (komplet beregning)"],
+        headers: ["Bygningstype", "Ekskl. moms", "Inkl. moms"],
         rows: [
-          ["Enfamiliehus", "Typisk 5.000-7.000 kr"],
-          ["Sommerhus og fritidshus", "Typisk 5.000-7.000 kr"],
-          ["Rækkehus og projekter med flere boliger", "Fra 8.000 kr, manuelt tilbud"],
-          ["Lager og hal", "5.500-9.500 kr"],
-          ["Kontor, handel og etagebyggeri", "8.000-12.500 kr"],
-          ["Store eller komplekse projekter", "Individuelt tilbud"],
+          ["Enfamiliehus", "5.000-7.000 kr", "6.250-8.750 kr"],
+          ["Sommerhus og fritidshus", "5.000-7.000 kr", "6.250-8.750 kr"],
+          ["Rækkehus og projekter med flere boliger (manuelt tilbud)", "Fra 8.000 kr", "Fra 10.000 kr"],
+          ["Lager og hal", "5.500-9.500 kr", "6.875-11.875 kr"],
+          ["Kontor, handel og etagebyggeri", "8.000-12.500 kr", "10.000-15.625 kr"],
+          ["Store eller komplekse projekter", "Efter tilbud", "Efter tilbud"],
         ],
       },
       {
         type: "paragraph",
-        text: "Tallene er vejledende. Den faktiske pris afhænger af, hvor mange konstruktionstyper projektet har, og hvilke grænseværdikrav der gælder. Brug vores [BR18-tjekker](/vaerktoejer/br18-tjekker) for at få et hurtigt prisestimat for netop dit projekt, eller [send tegningerne](/kontakt) og få et fast tilbud inden 24 timer. Er du i tvivl, om dit projekt overhovedet skal have en LCA, så se [hvornår en LCA-beregning er lovpligtig](/blog/hvornaar-er-lca-lovpligtig).",
+        text: "Tallene er vejledende. Hvor der kun står én pris i resten af artiklen, er den ekskl. moms. Den faktiske pris afhænger af, hvor mange konstruktionstyper projektet har, og hvilke grænseværdikrav der gælder. Brug vores [BR18-tjekker](/vaerktoejer/br18-tjekker) for at få et hurtigt prisestimat for netop dit projekt, eller [send tegningerne](/kontakt) og få et fast tilbud inden 24 timer. Er du i tvivl, om dit projekt overhovedet skal have en LCA, så se [hvornår en LCA-beregning er lovpligtig](/blog/hvornaar-er-lca-lovpligtig).",
       },
       {
         type: "heading2",
@@ -159,12 +159,12 @@ export const blogPosts: BlogPost[] = [
       {
         question: "Hvad koster en LCA-beregning for et enfamiliehus?",
         answer:
-          "For et typisk enfamiliehus ligger en komplet beregning omkring 5.000-7.000 kr ekskl. moms. Prisen følger husets opvarmede areal, og ingen beregning koster under 4.000 kr. Send dine tegninger, så giver vi et fast tilbud inden 24 timer.",
+          "For et typisk enfamiliehus ligger en komplet beregning omkring 5.000-7.000 kr ekskl. moms, svarende til 6.250-8.750 kr inkl. moms. Prisen følger husets opvarmede areal, og ingen beregning koster under 4.000 kr. Send dine tegninger, så giver vi et fast tilbud inden 24 timer.",
       },
       {
         question: "Er priserne inkl. eller ekskl. moms?",
         answer:
-          "Alle vores priser er ekskl. moms. De fleste af vores kunder er erhvervskunder, der kan trække momsen fra, så det er prisen ekskl. moms, der er relevant for dem.",
+          "Vores priser står ekskl. moms, fordi de fleste af vores kunder er virksomheder, der kan trække momsen fra. Bygger du som privat, skal du lægge 25 % til. En beregning til 5.000 kr ekskl. moms koster altså 6.250 kr inkl. moms. I pristabellen i artiklen kan du se begge priser.",
       },
       {
         question: "Hvad er forskellen på LCA Komplet og LCA Direkte?",
