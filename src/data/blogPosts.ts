@@ -652,6 +652,128 @@ export const blogPosts: BlogPost[] = [
     ],
   },
 
+  // ─── Post: Klimakrav 2027 ───
+  {
+    slug: "klimakrav-2027",
+    title: "Klimakrav 2027: hvad ved vi om de nye CO₂-grænser i byggeriet?",
+    metaTitle: "Klimakrav 2027: hvad ved vi nu?",
+    description:
+      "Klimakravene til nybyggeri strammes efter planen 1. juli 2027. De endelige grænser er ikke offentliggjort. Se pejlemærkerne, og hvad du kan gøre nu.",
+    date: "2026-12-28",
+    readingTime: "4 min",
+    content: [
+      {
+        type: "paragraph",
+        text: "Klimakravene til nybyggeri skal efter planen strammes 1. juli 2027. Men de endelige grænseværdier er ikke offentliggjort. Pr. 28. december 2026 har vi hverken fundet en vedtaget regel eller et udkast i høring. Der findes kun pejlemærker, og de peger på cirka 10 % lavere grænser end i dag.",
+      },
+      {
+        type: "heading2",
+        text: "Pejlemærkerne for 2027",
+      },
+      {
+        type: "paragraph",
+        text: "Tallene er i kg CO₂e/m²/år. Kolonnen for 2025 er de grænser, der gælder nu efter BR18 § 298. Kolonnen for 2027 er pejlemærker fra Social- og Boligstyrelsen, og styrelsen skriver selv, at de ikke er endeligt besluttet:",
+      },
+      {
+        type: "table",
+        headers: ["Bygningstype", "Gælder nu", "Pejlemærke 2027"],
+        rows: [
+          ["Sommerhuse under 150 m²", "4,0", "3,6"],
+          ["Enfamiliehuse, rækkehuse og sommerhuse fra 150 m²", "6,7", "6,0"],
+          ["Etageboliger, kontor, handel og lager", "7,5", "6,8"],
+          ["Øvrigt nybyggeri, fx skoler og børnehaver", "8,0", "7,2"],
+          ["Byggeprocessen (A4 og A5)", "1,5", "1,3"],
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Der er også pejlemærker for 2029. Dem finder du i vores [oversigt over grænseværdier](/blog/graensevaerdier-co2).",
+      },
+      {
+        type: "heading2",
+        text: "Hvad er besluttet, og hvad mangler?",
+      },
+      {
+        type: "list",
+        items: [
+          "Besluttet politisk: Aftalen fra maj 2024 lægger op til strammere grænser i trin frem mod 2029. Ifølge brancheforeningen FRI er det aftalt, at grænserne skal ned med 10 % i gennemsnit fra 1. juli 2027",
+          "Ikke offentliggjort: De endelige tal for hver bygningstype, og om alle typer skal strammes lige meget",
+          "Ikke offentliggjort: Overgangsreglen. I 2025 var det datoen for ansøgningen om byggetilladelse, der afgjorde, hvilke krav der gjaldt. Vi ved ikke, om det bliver det samme i 2027",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Tallene er heller ikke uden modstand. FRI har argumenteret for, at stramningen ikke bør være lige stor for alle bygningstyper. Reduction Roadmap 3.0 foreslår en gennemsnitlig grænse på 4,6 i 2027, hvor styrelsens fremskrivning ligger på 6,4. Slutresultatet kan altså blive et andet end tabellen ovenfor.",
+      },
+      {
+        type: "paragraph",
+        text: "Den ændring af BR18, der træder i kraft 1. januar 2027 (BEK nr. 1228), er en anden sag. Den ændrer ikke grænseværdierne.",
+      },
+      {
+        type: "heading2",
+        text: "Hvorfor er det et problem, at tallene kommer sent?",
+      },
+      {
+        type: "paragraph",
+        text: "Der er nu cirka et halvt år til 1. juli 2027. Det er kort tid i byggeriet. Et hus, der tegnes i dag, kan ende med at skulle holde en grænse, som ingen kender endnu. Rammer det 6,4, holder det kravet til et enfamiliehus i dag, men ikke pejlemærket på 6,0.",
+      },
+      {
+        type: "paragraph",
+        text: "Det lægger pres på hele kæden. Arkitekten skal vælge konstruktion, før grænsen er kendt. Entreprenøren skal give pris på materialer, der måske må skiftes. Og producenterne skal vide, hvor lavt deres produkter skal ned, før de kan ændre produktionen og dokumentere resultatet i en [EPD](/ordbog/epd).",
+      },
+      {
+        type: "heading2",
+        text: "Hvad kan du gøre nu?",
+      },
+      {
+        type: "list",
+        items: [
+          "Søger du byggetilladelse omkring sommeren 2027, så regn projektet mod både grænsen i dag og pejlemærket for 2027",
+          "Få lavet en tidlig [LCA-beregning](/blog/hvad-er-lca-beregning) med [hotspot-analyse](/ordbog/hotspot-analyse), mens fundament, dæk og tag stadig kan ændres",
+          "Spørg leverandørerne nu, om de har en produktspecifik EPD, og hvornår den udløber",
+          "Aftal, hvem der registrerer energi og affald på byggepladsen. Grænsen for [A4 og A5](/blog/a4-a5-dokumentation) ventes også at falde",
+          "Aftal i kontrakten, hvem der betaler, hvis et nyt krav betyder, at materialer skal skiftes",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Har du et projekt, der kan blive ramt? [Send os tegningerne](/kontakt), så regner vi det mod både grænsen i dag og pejlemærket for 2027.",
+      },
+      {
+        type: "heading2",
+        text: "Kilder",
+      },
+      {
+        type: "list",
+        items: [
+          "[BR18 bilag 2 på bygningsreglementet.dk](https://www.bygningsreglementet.dk/bilag/b2/bilag_2/?Layout=ShowAll), læst 28. december 2026",
+          "Social- og Boligstyrelsen: [FAQ fra Videncenter for Bygningers Klimapåvirkning](https://www.sbst.dk/byggeri/baeredygtigt-byggeri/videncenter-for-bygningers-klimapaavirkning/faq)",
+          "Social- og Boligstyrelsen: [Guide til byggeprocessen fra 1. juli 2025](https://cdn2.gopublic.dk/socialboligstyrelsen/Media/638731490173267243/VCBK_Guide_Byggeprocessen_fra_1._juli_2025-a%5B1%5D.pdf)",
+          "Social- og Boligministeriet: [Ny aftale stiller ambitiøse klimakrav til nyt byggeri](https://www.sm.dk/nyheder/nyhedsarkiv/2024/maj/ny-aftale-stiller-ambitioese-klimakrav-til-nyt-byggeri), maj 2024",
+          "FRI: [Nye klimakrav i byggeriet nærmer sig](https://www.frinet.dk/synspunkter/debat/debat-nye-klimakrav-i-byggeriet-naermer-sig-vi-skal-taenke-os-godt-om/), debatindlæg, 13. juni 2026",
+          "Dansk Erhverv: [Reduction Roadmap 3.0 sætter nyt klimamål for dansk byggeri](https://www.danskerhverv.dk/presse-og-nyheder/nyheder/2026/august/reduction-roadmap-3.0-satter-nyt-klimamal-for-dansk-byggeri), 2026",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Hvornår kommer de nye klimakrav i 2027?",
+        answer:
+          "Efter planen 1. juli 2027. Pr. 28. december 2026 har vi ikke fundet en vedtaget regel med de nye grænseværdier.",
+      },
+      {
+        question: "Hvad bliver grænseværdien for enfamiliehuse i 2027?",
+        answer:
+          "Det er ikke endeligt besluttet. Pejlemærket er 6,0 kg CO₂e/m²/år mod 6,7 i dag.",
+      },
+      {
+        question: "Gælder de nye krav for mit projekt, hvis jeg søger før 1. juli 2027?",
+        answer:
+          "Det kan ingen svare sikkert på, før reglerne er offentliggjort. Ved stramningen i 2025 gjaldt de hidtidige regler, når ansøgningen om byggetilladelse var indsendt før 1. juli 2025.",
+      },
+    ],
+  },
+
   // ─── Post 2: Nye klimakrav 2025 ───
   {
     slug: "klimakrav-2025",
