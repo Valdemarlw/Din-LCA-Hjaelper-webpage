@@ -13,6 +13,13 @@ describe("article on who is responsible for the LCA", () => {
     expect(faq.answer).toContain("afhænger af kontrakten");
   });
 
+  // Public clients may not require product-specific EPDs in a tender (Social- og Boligstyrelsen); private ones may.
+  it("separates private and public clients on EPD requirements in tenders", () => {
+    const items = post.content.flatMap((c) => c.items ?? []);
+    expect(items.find((i) => i.startsWith("Privat bygherre"))).toContain("Må gerne kræve");
+    expect(items.find((i) => i.startsWith("Offentlig bygherre"))).toContain("ikke kræve");
+  });
+
   it("keeps the title within the search limit and has no em dash", () => {
     expect(buildSeoTitle(post.metaTitle!).length).toBeLessThanOrEqual(MAX_SEO_TITLE_LENGTH);
     expect(JSON.stringify(post)).not.toContain("—");

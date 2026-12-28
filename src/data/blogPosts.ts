@@ -782,7 +782,7 @@ export const blogPosts: BlogPost[] = [
     description:
       "Bygherren har det endelige ansvar. Arkitekten eller ingeniøren laver typisk beregningen, og entreprenøren leverer de faktiske mængder. Se, hvem der gør hvad.",
     date: "2026-12-28",
-    readingTime: "5 min",
+    readingTime: "6 min",
     content: [
       {
         type: "paragraph",
@@ -799,6 +799,7 @@ export const blogPosts: BlogPost[] = [
           ["Det endelige ansvar over for kommunen", "Bygherren"],
           ["Selve LCA-beregningen", "Arkitekt eller ingeniør, i totalentreprise totalentreprenøren"],
           ["Mængder i projekteringen", "Arkitekt og ingeniør, fra 3D-model eller tegninger"],
+          ["Krav til CO₂ og EPD'er i udbuddet", "Bygherren med hjælp fra rådgiveren"],
           ["Faktiske mængder og materialer", "Entreprenørerne"],
           ["Data til A4 og A5", "Entreprenørerne og deres leverandører"],
           ["Opdatering til det færdige byggeri", "Den, der har lavet beregningen"],
@@ -817,20 +818,45 @@ export const blogPosts: BlogPost[] = [
         text: "Social- og Boligstyrelsens guide til rådgivere siger, at det typisk er arkitekten og/eller ingeniøren, der har ansvaret for LCA-beregningen. Mængderne trækkes fra 3D-modellen eller opgøres fra tegningerne. BR18 kræver kun én beregning, og den skal vise det færdige byggeri. Men en tidlig beregning viser, om projektet holder [grænseværdien](/blog/graensevaerdier-co2), mens det stadig er let at ændre materialerne.",
       },
       {
-        type: "heading3",
-        text: "2. Udførelse: entreprenørerne samler de faktiske tal",
-      },
-      {
         type: "paragraph",
-        text: "Under byggeriet ændrer mængder og produkter sig næsten altid lidt. Derfor skal entreprenørerne holde styr på, hvad der faktisk bliver brugt. Følgesedler og fakturaer kan bruges som dokumentation. Bliver et materiale skiftet ud, skal den, der regner, have det at vide, for det kan flytte resultatet.",
+        text: "Den første beregning bygger typisk på [generiske data](/ordbog/generiske-data). Den viser, hvilke bygningsdele der fylder mest, og hvor langt der er til grænsen. Er det tæt på, undersøger arkitekten eller ingeniøren, om konstruktionen eller materialerne skal ændres, eller om der er brug for [produktspecifikke EPD'er](/ordbog/produktspecifikke-data) for at komme under. De er mere præcise end de generiske data, fordi de gælder det konkrete produkt. Læg også lidt luft ind i beregningen, for projektet ændrer sig undervejs.",
       },
       {
         type: "heading3",
-        text: "3. Færdigmelding: beregningen opdateres til \"som udført\"",
+        text: "2. Udbud: kravene skrives ind i udbudsmaterialet",
       },
       {
         type: "paragraph",
-        text: "Til sidst bliver beregningen opdateret med de faktiske mængder og materialer. Det kaldes \"som udført\" eller \"as built\". Bygherren skal sikre, at den færdige dokumentation bliver sendt til kommunen ved færdigmelding.",
+        text: "Holder projektet kun grænsen, hvis nogle af materialerne har et lavt klimaaftryk, skal kravet stå i udbudsmaterialet. Ellers kan entreprenøren vælge et andet produkt, så beregningen ikke længere holder. Hvordan kravet bliver stillet, afhænger af udbudsformen og af, hvem bygherren er:",
+      },
+      {
+        type: "list",
+        items: [
+          "Fag- eller hovedentreprise: Rådgiveren har projekteret materialerne og kan skrive kravene ind ved de enkelte bygningsdele, for eksempel et højeste CO₂-tal eller krav om dokumentation.",
+          "Totalentreprise: Kravet kan stilles til hele bygningen, for eksempel et højeste antal kg CO₂e pr. m² pr. år. Så vælger totalentreprenøren selv de løsninger og EPD'er, der skal til.",
+          "Privat bygherre: Må gerne kræve, at der bliver brugt produkter med en produktspecifik EPD.",
+          "Offentlig bygherre: Må ifølge Social- og Boligstyrelsen ikke kræve produkter med en produktspecifik EPD i et udbud. Til gengæld må der gerne stilles funktionskrav, altså hvor meget CO₂ en byggevaregruppe eller hele bygningen højst må udlede.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Skriv også ind, hvilke data entreprenøren skal levere, i hvilket format og hvornår, og hvem der skal spørges, før et produkt bliver skiftet ud.",
+      },
+      {
+        type: "heading3",
+        text: "3. Udførelse: entreprenørerne samler de faktiske tal",
+      },
+      {
+        type: "paragraph",
+        text: "Under byggeriet ændrer mængder og produkter sig næsten altid lidt. Derfor skal entreprenørerne holde styr på, hvad der faktisk bliver brugt. Følgesedler og fakturaer kan bruges som dokumentation. Bliver et materiale skiftet ud, skal den, der regner, have det at vide og have den nye EPD, hvis der er regnet med en. Det nye materiale bør ikke have et højere klimaaftryk end det gamle, for så kan bygningen ende over grænsen.",
+      },
+      {
+        type: "heading3",
+        text: "4. Færdigmelding: beregningen opdateres til \"som udført\"",
+      },
+      {
+        type: "paragraph",
+        text: "Til sidst bliver beregningen opdateret med de faktiske mængder og materialer. Det kaldes \"som udført\" eller \"as built\". Bygherren skal sikre, at den færdige dokumentation bliver sendt til kommunen ved færdigmelding, for ellers kan bygningen ikke få ibrugtagningstilladelse. Sæt derfor tid af. Brancheinitiativet Værdibyg nævner projekter, hvor entreprenørerne afleverer mængderne to til tre måneder før aflevering.",
       },
       {
         type: "heading2",
@@ -891,8 +917,10 @@ export const blogPosts: BlogPost[] = [
         type: "list",
         items: [
           "Social- og Boligstyrelsen: [guide til bygningsejere](https://sbst.dk/Media/638731488785306278/VCBK_Guide_Bygningsejere_opt-a%5B1%5D.pdf), [guide til rådgivere](https://sbst.dk/Media/638731488963179170/VCBK_Guide_Raadgivere_opt-a%5B1%5D.pdf), [guide til entreprenører](https://sbst.dk/Media/638731488482376925/VCBK_Entreprenorer_opt-a%5B1%5D.pdf) og [guide til byggeprocessen fra 1. juli 2025](https://sbst.dk/Media/638731490173267243/VCBK_Guide_Byggeprocessen_fra_1._juli_2025-a%5B1%5D.pdf)",
+          "Social- og Boligstyrelsen: [Byggerådgivere og EPD'er](https://www.sbst.dk/byggeri/alt-om-epder/byggeaktoerer/byggeraadgivere) om krav til EPD'er i private og offentlige udbud",
+          "Værdibyg: [LCA-processen, vejledning 51](https://vaerdibyg.dk/wp-content/uploads/2025/07/51-LCA-processen-vejledning.pdf)",
           "Teknologisk Institut, 2026: [Klimakravene for byggeprocessen](https://www.teknologisk.dk/_/media/96102%5FKlimakravene%20for%20byggeprocessen%5Fdokumentationsbehov%20spild%20og%20afd%E6kning%20af%20barrierer%5F2026.pdf)",
-          "DI Byggeri: [FAQ om BR18 og klimaberegning](https://www.danskindustri.dk/brancher/di-byggeri/baeredygtighed-i-byggeriet/artikler/12/faq-om-br-18-og-klimaberegning/)",
+          "DI Byggeri: [FAQ om BR18 og klimaberegning](https://www.danskindustri.dk/brancher/di-byggeri/viden-og-vejledning/baredygtighed-esg/baeredygtighed-i-byggeriet/faq-om-br-18-og-klimaberegning/)",
           "Bygningsreglementet: [BR18 § 297 og § 298](https://www.bygningsreglementet.dk/tekniske-bestemmelser/11/krav/) og [§ 40 om færdigmelding](https://www.bygningsreglementet.dk/administrative-bestemmelser/krav/)",
         ],
       },
@@ -917,6 +945,11 @@ export const blogPosts: BlogPost[] = [
         question: "Skal entreprenøren levere EPD'er?",
         answer:
           "Det afhænger af kontrakten. Skal entreprenøren finde EPD'er på de produkter, der bliver købt ind, bør det stå klart i aftalen. Uden en EPD kan man bruge de generiske data i BR18 bilag 2, tabel 7.",
+      },
+      {
+        question: "Må bygherren kræve EPD'er i udbudsmaterialet?",
+        answer:
+          "En privat bygherre må gerne kræve produkter med en produktspecifik EPD. En offentlig bygherre må det ifølge Social- og Boligstyrelsen ikke, men kan i stedet sætte et loft over CO₂-udledningen for en byggevaregruppe eller for hele bygningen.",
       },
     ],
   },
