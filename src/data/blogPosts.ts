@@ -780,95 +780,100 @@ export const blogPosts: BlogPost[] = [
     title: "Hvem har ansvaret for LCA-beregningen: bygherre, rådgiver eller entreprenør?",
     metaTitle: "Hvem har ansvaret for LCA-beregningen?",
     description:
-      "Bygherren har ansvaret over for kommunen. Hvem der laver beregningen og leverer EPD'er og mængder, afhænger af jeres aftale. Se fordelingen, og hvad I bør aftale.",
+      "Bygherren har det endelige ansvar. Arkitekten eller ingeniøren laver typisk beregningen, og entreprenøren leverer de faktiske mængder. Se, hvem der gør hvad.",
     date: "2026-12-28",
     readingTime: "5 min",
     content: [
       {
         type: "paragraph",
-        text: "Bygherren har ansvaret over for kommunen for, at LCA-beregningen bliver lavet og sendt ind. Selve beregningen kan en rådgiver, en totalentreprenør eller et typehusfirma lave. Hvem der skal levere mængder, EPD'er og data fra byggepladsen, afhænger af aftalen. Entreprenøren har altså ikke automatisk pligt til at levere EPD'er.",
+        text: "Bygherren har det endelige ansvar for LCA-beregningen over for kommunen. I praksis er det typisk arkitekten eller ingeniøren, der laver den ud fra 3D-modellen eller tegningerne. Når byggeriet er færdigt, skal beregningen svare til det, der faktisk er bygget, og her kommer tallene fra entreprenørerne. Den præcise fordeling afhænger af projektets størrelse og af, hvad I har aftalt.",
       },
       {
         type: "heading2",
-        text: "Kort overblik over ansvaret",
+        text: "Hvem gør typisk hvad?",
       },
       {
         type: "table",
-        headers: ["Hvem", "Typisk ansvar"],
+        headers: ["Opgave", "Typisk hos"],
         rows: [
-          ["Bygherre (bygningsejer)", "Har det endelige ansvar for, at kravene er overholdt, og at beregningen sendes til kommunen"],
-          ["Rådgiver", "Laver beregningen, hvis det er en del af rådgiveraftalen"],
-          ["Totalentreprenør", "Står som udgangspunkt for beregningen, medmindre andet er aftalt"],
-          ["Fag- og hovedentreprenør", "Leverer de oplysninger om materialer, mængder og byggeplads, som kontrakten kræver"],
-          ["Producent", "Udgiver EPD'en for sit eget produkt, hvis der findes en"],
+          ["Det endelige ansvar over for kommunen", "Bygherren"],
+          ["Selve LCA-beregningen", "Arkitekt eller ingeniør, i totalentreprise totalentreprenøren"],
+          ["Mængder i projekteringen", "Arkitekt og ingeniør, fra 3D-model eller tegninger"],
+          ["Faktiske mængder og materialer", "Entreprenørerne"],
+          ["Data til A4 og A5", "Entreprenørerne og deres leverandører"],
+          ["Opdatering til det færdige byggeri", "Den, der har lavet beregningen"],
         ],
       },
       {
         type: "heading2",
-        text: "Bygherren har ansvaret over for kommunen",
+        text: "Sådan foregår det fra projektering til færdigmelding",
+      },
+      {
+        type: "heading3",
+        text: "1. Projektering: arkitekten eller ingeniøren regner",
       },
       {
         type: "paragraph",
-        text: "Det er bygningsejeren, der har ansvaret for, at det færdige byggeri er lovligt. Det står i [vejledningen om byggesagsbehandling efter BR18](https://www.bygningsreglementet.dk/administrative-bestemmelser/brv/vejledning-om-byggesagsbehandling-efter-br18/7_1_faerdigmelding/). Beregningen er en del af den dokumentation, som skal sendes til kommunen ved færdigmelding.",
+        text: "Social- og Boligstyrelsens guide til rådgivere siger, at det typisk er arkitekten og/eller ingeniøren, der har ansvaret for LCA-beregningen. Mængderne trækkes fra 3D-modellen eller opgøres fra tegningerne. BR18 kræver kun én beregning, og den skal vise det færdige byggeri. Men en tidlig beregning viser, om projektet holder [grænseværdien](/blog/graensevaerdier-co2), mens det stadig er let at ændre materialerne.",
+      },
+      {
+        type: "heading3",
+        text: "2. Udførelse: entreprenørerne samler de faktiske tal",
       },
       {
         type: "paragraph",
-        text: "Bygherren kan godt give opgaven til en rådgiver eller en totalentreprenør. Men ansvaret over for kommunen bliver hos bygherren, også når en anden laver beregningen.",
+        text: "Under byggeriet ændrer mængder og produkter sig næsten altid lidt. Derfor skal entreprenørerne holde styr på, hvad der faktisk bliver brugt. Følgesedler og fakturaer kan bruges som dokumentation. Bliver et materiale skiftet ud, skal den, der regner, have det at vide, for det kan flytte resultatet.",
+      },
+      {
+        type: "heading3",
+        text: "3. Færdigmelding: beregningen opdateres til \"som udført\"",
+      },
+      {
+        type: "paragraph",
+        text: "Til sidst bliver beregningen opdateret med de faktiske mængder og materialer. Det kaldes \"som udført\" eller \"as built\". Bygherren skal sikre, at den færdige dokumentation bliver sendt til kommunen ved færdigmelding.",
       },
       {
         type: "heading2",
-        text: "Hvem laver selve beregningen?",
+        text: "Hvem står for A4 og A5?",
       },
       {
         type: "paragraph",
-        text: "Det kommer an på, hvordan byggeriet er organiseret:",
+        text: "[A4 og A5](/blog/a4-a5-dokumentation) dækker transporten til byggepladsen og selve byggeprocessen. Tallene kommer stort set altid fra entreprenøren, for det er på byggepladsen, at strøm, varme, brændstof og affald bliver registreret. Transporten får entreprenøren typisk oplyst af leverandørerne. Teknologisk Institut har i 2026 interviewet tre entreprenører om det, og her endte ansvaret for at samle data fra pladsen oftest hos byggeledelsen.",
+      },
+      {
+        type: "paragraph",
+        text: "Tallene bliver derefter regnet ind i LCA'en. Det gør typisk rådgiveren eller totalentreprenøren. Til transport og affald har BR18 også standardværdier, som kan bruges, hvis der mangler data.",
+      },
+      {
+        type: "heading2",
+        text: "Fordelingen varierer med projektet",
       },
       {
         type: "list",
         items: [
-          "Fag- eller hovedentreprise: Efter AB 18 § 20 sørger bygherren for den nødvendige godkendelse af projektet. Derfor er det normalt bygherren eller bygherrens rådgiver, der får beregningen lavet.",
-          "Totalentreprise: Efter ABT 18 § 18 og § 20 står totalentreprenøren for projekteringen og for den nødvendige godkendelse. DI Byggeri vurderer, at klimaberegningen derfor som udgangspunkt er en del af totalentreprenørens ydelse.",
-          "Typehus: Typehusfirmaet laver ofte beregningen som en del af huset. Tjek, at det står i kontrakten.",
+          "Typehus: Typehusfirmaet står typisk for beregningen som en del af huset. Spørg, om den er med i prisen.",
+          "Mindre byggeri med egen arkitekt: Arkitekten laver beregningen eller får en LCA-rådgiver til det. Håndværkerne oplyser, hvad de har brugt.",
+          "Større byggeri med rådgivere: Arkitekten eller ingeniøren regner ud fra 3D-modellen. Hver entreprenør leverer mængder og data for sin egen del af arbejdet.",
+          "Totalentreprise: Totalentreprenøren skal normalt sikre, at byggeriet overholder klimakravene, og får ofte egne rådgivere til at lave beregningen. Bygherren har stadig det endelige ansvar over for kommunen.",
         ],
       },
       {
-        type: "paragraph",
-        text: "AB 18 og ABT 18 gælder kun, hvis I har aftalt dem, og kontrakten kan fordele opgaverne anderledes. Læs derfor altid jeres egen aftale først.",
-      },
-      {
         type: "heading2",
-        text: "Skal entreprenøren levere EPD'er?",
+        text: "Hvad bør I aftale fra starten?",
       },
       {
         type: "paragraph",
-        text: "Kun hvis det er aftalt. DI Byggeri anbefaler, at det bliver klart og tydeligt aftalt, hvis entreprenøren skal indsamle og levere EPD'er. Det samme gælder de faktisk anvendte mængder. Social- og Boligstyrelsens guide til entreprenører siger også, at ansvaret afhænger af, hvad der står i kontrakten.",
-      },
-      {
-        type: "paragraph",
-        text: "Oplysninger om selve materialerne er noget andet. Når entreprenøren selv vælger materialerne, hører det efter DI Byggeris vurdering som udgangspunkt med til opgaven at oplyse, hvad der er brugt. Det sker typisk gennem den almindelige kvalitetssikring.",
-      },
-      {
-        type: "paragraph",
-        text: "BR18 kræver heller ikke, at der bruges en [EPD](/ordbog/epd) for hvert materiale. Beregningen kan laves med de generiske data i bygningsreglementets bilag 2, tabel 7. En EPD bliver vigtig, når det konkrete produkt har et lavere aftryk end de generiske data, og projektet ligger tæt på [grænseværdien](/blog/graensevaerdier-co2). Skift derfor ikke et produkt, som beregningen bygger på, uden at tale med den, der regner.",
-      },
-      {
-        type: "heading2",
-        text: "Hvad bør I aftale, før byggeriet går i gang?",
+        text: "Fordelingen ovenfor er den typiske. Det er jeres kontrakt, der afgør, hvem der skal gøre hvad. Få derfor svar på de her spørgsmål, før byggeriet går i gang:",
       },
       {
         type: "list",
         items: [
-          "Hvem laver beregningen, og hvem opdaterer den, så den svarer til det færdige byggeri?",
-          "Hvem finder EPD'erne, og for hvilke materialer?",
-          "Hvem opgør de endelige mængder, og i hvilket format?",
-          "Hvem registrerer strøm, brændstof, affald og transport til [A4 og A5](/blog/a4-a5-dokumentation)?",
-          "Hvem skal godkende et materialeskift, før der bliver bestilt?",
-          "Hvad sker der, hvis bygningen ender over grænseværdien?",
+          "Hvem laver beregningen, og hvem opdaterer den til sidst?",
+          "Hvem leverer de faktiske mængder, i hvilket format og hvornår?",
+          "Hvem registrerer strøm, brændstof, affald og transport på byggepladsen?",
+          "Hvem finder [EPD'er](/ordbog/epd) på de produkter, hvor det er nødvendigt?",
+          "Hvem skal godkende det, hvis et materiale bliver skiftet ud?",
         ],
-      },
-      {
-        type: "paragraph",
-        text: "Skriv svarene ind i udbudsmaterialet eller kontrakten. Så ved entreprenøren, hvad prisen skal dække, og bygherren står ikke og mangler data ved færdigmelding.",
       },
       {
         type: "heading2",
@@ -876,7 +881,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         type: "paragraph",
-        text: "Hos Din LCA Hjælper laver vi beregningen og opdaterer den ved færdigmelding. Vi siger til, hvilke data vi mangler, så I kan aftale, hvem der skaffer dem. [Send dine tegninger](/kontakt), så får du et fast tilbud inden 24 timer.",
+        text: "Hos Din LCA Hjælper laver vi beregningen for bygherrer, arkitekter, ingeniører og entreprenører. Vi trækker mængderne ud af jeres model eller tegninger, siger til, hvad vi mangler fra byggepladsen, og opdaterer beregningen ved færdigmelding. [Send dine tegninger](/kontakt), så får du et fast tilbud inden 24 timer.",
       },
       {
         type: "heading2",
@@ -885,37 +890,33 @@ export const blogPosts: BlogPost[] = [
       {
         type: "list",
         items: [
-          "Social- og Boligstyrelsens Videncenter om Bygningers Klimapåvirkninger: [guide til bygningsejere](https://sbst.dk/Media/638731488785306278/VCBK_Guide_Bygningsejere_opt-a%5B1%5D.pdf) og [guide til entreprenører](https://sbst.dk/Media/638731488482376925/VCBK_Entreprenorer_opt-a%5B1%5D.pdf)",
+          "Social- og Boligstyrelsen: [guide til bygningsejere](https://sbst.dk/Media/638731488785306278/VCBK_Guide_Bygningsejere_opt-a%5B1%5D.pdf), [guide til rådgivere](https://sbst.dk/Media/638731488963179170/VCBK_Guide_Raadgivere_opt-a%5B1%5D.pdf), [guide til entreprenører](https://sbst.dk/Media/638731488482376925/VCBK_Entreprenorer_opt-a%5B1%5D.pdf) og [guide til byggeprocessen fra 1. juli 2025](https://sbst.dk/Media/638731490173267243/VCBK_Guide_Byggeprocessen_fra_1._juli_2025-a%5B1%5D.pdf)",
+          "Teknologisk Institut, 2026: [Klimakravene for byggeprocessen](https://www.teknologisk.dk/_/media/96102%5FKlimakravene%20for%20byggeprocessen%5Fdokumentationsbehov%20spild%20og%20afd%E6kning%20af%20barrierer%5F2026.pdf)",
           "DI Byggeri: [FAQ om BR18 og klimaberegning](https://www.danskindustri.dk/brancher/di-byggeri/baeredygtighed-i-byggeriet/artikler/12/faq-om-br-18-og-klimaberegning/)",
           "Bygningsreglementet: [BR18 § 297 og § 298](https://www.bygningsreglementet.dk/tekniske-bestemmelser/11/krav/) og [§ 40 om færdigmelding](https://www.bygningsreglementet.dk/administrative-bestemmelser/krav/)",
-          "Aftalevilkår: [AB 18](https://www.retsinformation.dk/eli/accn/C20180963260) og [ABT 18](https://www.retsinformation.dk/eli/accn/C20190902260)",
         ],
-      },
-      {
-        type: "paragraph",
-        text: "Artiklen er generel vejledning. Er I uenige om en konkret kontrakt, så spørg en advokat.",
       },
     ],
     faqs: [
       {
         question: "Hvem har ansvaret for LCA-beregningen?",
         answer:
-          "Bygherren har det endelige ansvar over for kommunen. En rådgiver, en totalentreprenør eller et typehusfirma kan lave selve beregningen, hvis det er aftalt.",
+          "Bygherren har det endelige ansvar over for kommunen. Selve beregningen laver arkitekten eller ingeniøren typisk, og i totalentreprise er det normalt totalentreprenøren, der står for den.",
+      },
+      {
+        question: "Hvem leverer mængderne til LCA-beregningen?",
+        answer:
+          "I projekteringen kommer mængderne fra arkitektens og ingeniørens 3D-model eller tegninger. Til sidst leverer entreprenørerne de faktiske mængder, så beregningen svarer til det færdige byggeri.",
+      },
+      {
+        question: "Hvem står for A4 og A5?",
+        answer:
+          "Data kommer stort set altid fra entreprenøren og leverandørerne, fordi forbrug, affald og transport bliver registreret på byggepladsen. Rådgiveren eller totalentreprenøren regner dem typisk ind i LCA'en.",
       },
       {
         question: "Skal entreprenøren levere EPD'er?",
         answer:
-          "Det afhænger af kontrakten. Entreprenøren har ikke automatisk pligt til at levere EPD'er, så det bør stå klart i aftalen, hvem der finder dem, og for hvilke materialer.",
-      },
-      {
-        question: "Hvem har ansvaret for beregningen i en totalentreprise?",
-        answer:
-          "Totalentreprenøren står som udgangspunkt for beregningen, når ABT 18 er aftalt. Bygherren har stadig ansvaret over for kommunen for, at byggeriet er lovligt.",
-      },
-      {
-        question: "Kan man lave en LCA-beregning uden EPD'er?",
-        answer:
-          "Ja. BR18 har generiske data i bilag 2, tabel 7, som kan bruges i stedet. EPD'er er relevante, når de konkrete produkter har et lavere aftryk end de generiske data.",
+          "Det afhænger af kontrakten. Skal entreprenøren finde EPD'er på de produkter, der bliver købt ind, bør det stå klart i aftalen. Uden en EPD kan man bruge de generiske data i BR18 bilag 2, tabel 7.",
       },
     ],
   },
