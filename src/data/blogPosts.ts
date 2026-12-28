@@ -907,7 +907,15 @@ export const blogPosts: BlogPost[] = [
       },
       {
         type: "paragraph",
-        text: "Hos Din LCA Hjælper laver vi beregningen for bygherrer, arkitekter, ingeniører og entreprenører. Vi trækker mængderne ud af jeres model eller tegninger, siger til, hvad vi mangler fra byggepladsen, og opdaterer beregningen ved færdigmelding. [Send dine tegninger](/kontakt), så får du et fast tilbud inden 24 timer.",
+        text: "Hos Din LCA Hjælper laver vi beregningen for bygherrer, arkitekter, ingeniører og entreprenører. Vi trækker mængderne ud af jeres model eller tegninger, siger til, hvad vi mangler fra byggepladsen, og opdaterer beregningen ved færdigmelding.",
+      },
+      {
+        type: "paragraph",
+        text: "Er projektet tæt på grænsen, hjælper vi med at finde de løsninger og materialer, der bringer det under. Vi ser på, hvor det giver mening at bruge EPD'er, og hjælper med at formulere krav til CO₂ og EPD'er i udbudsmaterialet, hvis der er brug for det.",
+      },
+      {
+        type: "paragraph",
+        text: "[Send dine tegninger](/kontakt), så får du et fast tilbud inden 24 timer.",
       },
       {
         type: "heading2",
