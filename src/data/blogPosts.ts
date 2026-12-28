@@ -664,7 +664,7 @@ export const blogPosts: BlogPost[] = [
     content: [
       {
         type: "paragraph",
-        text: "Klimakravene til nybyggeri skal efter planen strammes 1. juli 2027. Men de endelige grænseværdier er ikke offentliggjort. Pr. 28. december 2026 har vi hverken fundet en vedtaget regel eller et udkast i høring. Der findes kun pejlemærker, og de peger på cirka 10 % lavere grænser end i dag.",
+        text: "Klimakravene til nybyggeri skal efter planen strammes 1. juli 2027. Men de nye grænseværdier er ikke officielle endnu, og de endelige tal er ikke offentliggjort (status 28. december 2026). Indtil da findes der pejlemærker fra Social- og Boligstyrelsen, og de peger på cirka 10 % lavere grænser end i dag.",
       },
       {
         type: "heading2",
@@ -698,7 +698,7 @@ export const blogPosts: BlogPost[] = [
         items: [
           "Besluttet politisk: Aftalen fra maj 2024 lægger op til strammere grænser i trin frem mod 2029. Ifølge brancheforeningen FRI er det aftalt, at grænserne skal ned med 10 % i gennemsnit fra 1. juli 2027",
           "Ikke offentliggjort: De endelige tal for hver bygningstype, og om alle typer skal strammes lige meget",
-          "Ikke offentliggjort: Overgangsreglen. I 2025 var det datoen for ansøgningen om byggetilladelse, der afgjorde, hvilke krav der gjaldt. Vi ved ikke, om det bliver det samme i 2027",
+          "Ikke offentliggjort: Overgangsreglen. I 2025 var det datoen for ansøgningen om byggetilladelse, der afgjorde, hvilke krav der gjaldt. Reglen for 2027 er ikke fastlagt endnu",
         ],
       },
       {
@@ -759,7 +759,7 @@ export const blogPosts: BlogPost[] = [
       {
         question: "Hvornår kommer de nye klimakrav i 2027?",
         answer:
-          "Efter planen 1. juli 2027. Pr. 28. december 2026 har vi ikke fundet en vedtaget regel med de nye grænseværdier.",
+          "Efter planen 1. juli 2027. De nye grænseværdier er ikke officielle endnu (status 28. december 2026).",
       },
       {
         question: "Hvad bliver grænseværdien for enfamiliehuse i 2027?",
@@ -769,7 +769,7 @@ export const blogPosts: BlogPost[] = [
       {
         question: "Gælder de nye krav for mit projekt, hvis jeg søger før 1. juli 2027?",
         answer:
-          "Det kan ingen svare sikkert på, før reglerne er offentliggjort. Ved stramningen i 2025 gjaldt de hidtidige regler, når ansøgningen om byggetilladelse var indsendt før 1. juli 2025.",
+          "Det er ikke fastlagt endnu. Ved stramningen i 2025 gjaldt de hidtidige regler, når ansøgningen om byggetilladelse var indsendt før 1. juli 2025.",
       },
     ],
   },
